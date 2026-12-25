@@ -1,9 +1,8 @@
-/* Discothèque's faces, self-hosted. Fraunces needs its full axis set for SOFT and WONK. */
+/* Discothèque's faces, self-hosted. Fraunces comes with its full axis set: a page that wants it softer
+   can say so with SOFT and WONK. */
 @import '@fontsource-variable/fraunces/full.css';
 @import '@fontsource-variable/fraunces/full-italic.css';
-@import '@fontsource-variable/karla/wght.css';
-@import '@fontsource-variable/karla/wght-italic.css';
+@import '@fontsource-variable/archivo/wght.css';
+@import '@fontsource-variable/archivo/wght-italic.css';
 @import '@fontsource-variable/jetbrains-mono/wght.css';
 @import '@fontsource/shrikhand/400.css';
-@import '@fontsource/bagel-fat-one/latin-400.css';
-@import '@fontsource/bagel-fat-one/latin-ext-400.css';

@@ -981,7 +981,7 @@ add(
   'Transitions',
   'lights',
   'Theme switch',
-  'The new lighting spreads as a circle from the switch (Folio and reduced motion: a cross-fade). Switches this whole page.',
+  'Light spreads as a circle from the switch, and shrinks back into it (Folio and reduced motion: a cross-fade). Switches this whole page.',
   (stage) => {
     stage.innerHTML = `<div class="center"><button type="button" class="btn primary" data-moment="press">Switch the lights</button></div>`;
     const btn = $('button', stage);
@@ -991,6 +991,7 @@ add(
       return switchLights(() => document.documentElement.setAttribute('data-theme', next), {
         x: r.left + r.width / 2,
         y: r.top + r.height / 2,
+        back: next === 'dark',
       });
     };
     return () => btn.onclick();

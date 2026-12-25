@@ -415,11 +415,16 @@ function sharedNamesCss({ id, tokens: look }) {
   const missing = [...baseColors].filter((n) => !own.has(n));
   if (missing.length) throw new Error(`No ${look.name} value for colour(s): ${missing.join(', ')}`);
   const colors = [...look.color.tokens, ...(look.shadow?.tokens ?? [])];
-  const vars = (theme) => colors.map((tok) => [tok.name, valueIn(tok, theme, light)]);
+  // A look value is one string, or one per theme ({ light, dark }) when it changes with the theme.
+  const values = Object.entries(look.look?.values ?? {});
+  const vars = (theme) => [
+    ...colors.map((tok) => [tok.name, valueIn(tok, theme, light)]),
+    ...values.filter(([, v]) => typeof v !== 'string').map(([k, v]) => [k, lower(v[theme])]),
+  ];
   const plain = [
     ...Object.entries(look.type?.families ?? {}).map(([k, v]) => [`font-${k}`, v]),
     ...(look.motion ? motionVars(look.motion) : []),
-    ...Object.entries(look.look?.values ?? {}),
+    ...values.filter(([, v]) => typeof v === 'string'),
     ...textVars(look.type?.scale),
     ['temper', look.temper],
   ];
@@ -631,24 +636,38 @@ const contrastFailures = failures(declared, contrast.pairs, lookInfo);
       'backdrop',
       'The dimmed backdrop behind dialogs. Folio only; the default look tints each backdrop in its own rule.',
     );
-    for (const name of Object.keys(declared.folio.light)) {
-      if (/^fs-/.test(name))
-        note(
-          name,
-          `Folio only: the size Folio uses where component CSS writes \`font-size: var(--${name}, …)\` with the default size as the fallback.`,
-        );
-      if (/^fw-/.test(name))
-        note(
-          name,
-          `Folio only: the weight Folio uses where component CSS writes \`font-weight: var(--${name}, …)\` with the default weight as the fallback.`,
-        );
-      if (/^r-/.test(name))
-        note(
-          name,
-          `Folio only: Folio's corner where component CSS writes \`border-radius: var(--${name}, ${name.slice(2)}px)\`.`,
-        );
-    }
   }
+  // Sizes a look may set, which component CSS reads with a size of its own as the fallback.
+  const hooks = [
+    [/^fs-/, 'size', (n) => `font-size: var(--${n}, …)`],
+    [/^fw-/, 'weight', (n) => `font-weight: var(--${n}, …)`],
+    [
+      /^r-/,
+      'corner',
+      (n) => `border-radius: var(--${n}, ${/^r-\d+$/.test(n) ? `${n.slice(2)}px` : '999px'})`,
+    ],
+    [
+      /^h-/,
+      'height',
+      (n) => `min-height: var(--${n}, ${/^h-\d+$/.test(n) ? `${n.slice(2)}px` : '…'})`,
+    ],
+  ];
+  for (const { id } of looks)
+    for (const name of Object.keys(declared[id].light))
+      for (const [pattern, what, css] of hooks)
+        if (pattern.test(name))
+          note(
+            name,
+            `The ${what} a look uses where component CSS writes \`${css(name)}\`. A look that doesn't set it gets the fallback.`,
+          );
+  note(
+    'p-field',
+    'The space above and below the text of a field. Write `padding-block: var(--p-field, 9px)`.',
+  );
+  note(
+    'display-axes',
+    'The variable axes of the display face, for `font-variation-settings`: Fraunces sharp and upright in Discothèque. Write `font-variation-settings: var(--display-axes, normal)`, after any `font` shorthand, which resets it.',
+  );
   const momentsCss = [
     readText('packages/core/moments.css'),
     readText('packages/core/src/calm.css'),

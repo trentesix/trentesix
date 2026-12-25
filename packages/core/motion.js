@@ -566,11 +566,15 @@ export async function bin(row, { back = false } = {}) {
 let lights = 0;
 /**
  * Runs `apply` (which switches the theme) inside a View Transition: Discothèque's new lighting
- * spreads as a circle from (x, y); Folio and Relais, and reduced motion, cross-fade. Where View
+ * spreads as a circle from (x, y); with `back`, the old one shrinks into (x, y) instead, for
+ * turning the lights off. Folio and Relais, and reduced motion, cross-fade. Where View
  * Transitions aren't supported it just awaits apply(). An apply that throws is reported like an
  * uncaught error; the promise still resolves.
  */
-export async function switchLights(apply, { x = innerWidth / 2, y = innerHeight / 2 } = {}) {
+export async function switchLights(
+  apply,
+  { x = innerWidth / 2, y = innerHeight / 2, back = false } = {},
+) {
   const mine = ++lights;
   const run = async () => {
     try {
@@ -582,21 +586,30 @@ export async function switchLights(apply, { x = innerWidth / 2, y = innerHeight 
   if (!document.startViewTransition) return run();
   const fade = calm() || reduced();
   const r = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-  html().setAttribute('data-lights', '');
+  const shrink = back && !fade;
+  html().setAttribute('data-lights', shrink ? 'back' : '');
+  let light;
   try {
     const vt = document.startViewTransition(run);
     await vt.ready;
-    const pseudoElement = '::view-transition-new(root)';
-    html().animate(
-      fade
-        ? { opacity: [0, 1] }
-        : { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`] },
+    const pseudoElement = `::view-transition-${shrink ? 'old' : 'new'}(root)`;
+    const circle = [`circle(0px at ${x}px ${y}px)`, `circle(${r}px at ${x}px ${y}px)`];
+    light = html().animate(
+      fade ? { opacity: [0, 1] } : { clipPath: shrink ? circle.reverse() : circle },
       fade
         ? { pseudoElement, duration: reduced() ? 200 : 250, easing: 'linear' }
-        : { pseudoElement, duration: 560, easing: 'cubic-bezier(0.5, 0, 0.2, 1)' },
+        : {
+            pseudoElement,
+            duration: 560,
+            easing: 'cubic-bezier(0.5, 0, 0.2, 1)',
+            // Shrunk to nothing, the old page must not come back for a last frame.
+            fill: 'forwards',
+          },
     );
     await vt.finished;
   } catch {}
+  // Held at its end, it would hide the same page in the next switch.
+  light?.cancel();
   // An overlapping call owns the attribute now.
   if (mine === lights) html().removeAttribute('data-lights');
 }

@@ -1,6 +1,6 @@
 # @trentesix/discotheque
 
-Discothèque, the default look: print you can touch. Warm paper, thick ink outlines, hard offset shadows, a serif for display.
+Discothèque, the default look: a well-set printed page. Ivory paper and warm black, square-cut corners, thin ink outlines, a sharp serif for display.
 
 | Light                                                                                                         | Dark                                                                                                        |
 | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |

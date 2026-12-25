@@ -1155,6 +1155,10 @@
   animation: none;
   mix-blend-mode: normal;
 }
+/* On the way back the old page shrinks, so it goes over the new one. */
+:root[data-lights='back']::view-transition-old(root) {
+  z-index: 1;
+}
 
 /* ── ticker · LiveBand ──────────────────────────────────────────────────────────────────────── */
 /* The track scrolls for --ticker-time and stops while the element holding it is hovered or

@@ -6,7 +6,7 @@ import { chromium } from 'playwright-core';
 import { serve } from './fixture/serve.mjs';
 
 const CANVAS = { light: '#f5f6f8', dark: '#111418' }; // Folio's --paper
-const PAPER = { light: '#f7ebd0', dark: '#1c110a' }; // Discothèque's
+const PAPER = { light: '#f5f1e8', dark: '#14110f' }; // Discothèque's
 
 let server;
 let browser;
