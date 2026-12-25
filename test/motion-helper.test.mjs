@@ -278,6 +278,40 @@ test('switchLights awaits apply, survives a throwing apply, and clears data-ligh
   assert.equal(r.threw, false);
 });
 
+test('switchLights grows the new page, and with back shrinks the old one over it', async () => {
+  const r = await inPage(async ({ switchLights }) => {
+    // The page opens in Devis, which cross-fades.
+    document.documentElement.dataset.look = 'discotheque';
+    const seen = async (options) => {
+      const done = switchLights(() => {}, { x: 10, y: 20, ...options });
+      let found;
+      for (let i = 0; i < 120 && !found; i++) {
+        await new Promise((r) => requestAnimationFrame(r));
+        found = document
+          .getAnimations()
+          .find(
+            (a) => /old|new/.test(a.effect?.pseudoElement) && a.effect.getKeyframes()[0].clipPath,
+          );
+      }
+      const [from, to] = found.effect.getKeyframes().map((k) => parseFloat(k.clipPath.slice(7)));
+      const out = {
+        page: found.effect.pseudoElement,
+        grows: to > from,
+        z: getComputedStyle(document.documentElement, '::view-transition-old(root)').zIndex,
+      };
+      await done;
+      out.left = document.getAnimations().filter((a) => a.effect?.pseudoElement).length;
+      return out;
+    };
+    return [await seen({}), await seen({ back: true }), await seen({})];
+  });
+  assert.deepEqual(r, [
+    { page: '::view-transition-new(root)', grows: true, z: 'auto', left: 0 },
+    { page: '::view-transition-old(root)', grows: false, z: '1', left: 0 },
+    { page: '::view-transition-new(root)', grows: true, z: 'auto', left: 0 },
+  ]);
+});
+
 test('overlapping switchLights calls do not clear data-lights early', async () => {
   const r = await inPage(async ({ switchLights }) => {
     const slow = switchLights(async () => new Promise((r) => setTimeout(r, 150)));

@@ -74,8 +74,8 @@ export declare function growFrom(
 /** Slides a row out and closes its gap; `{back: true}` (undo) opens the gap and slides it back. A newer call on the row takes over. */
 export declare function bin(row: HTMLElement, options?: { back?: boolean }): Motion;
 
-/** Runs `apply` inside a View Transition that spreads from (x, y); awaits it directly where unsupported. A throwing `apply` is reported, not rejected. */
+/** Runs `apply` inside a View Transition that spreads from (x, y), or with `{back: true}` shrinks the old page into it; awaits it directly where unsupported. A throwing `apply` is reported, not rejected. */
 export declare function switchLights(
   apply: () => void | Promise<void>,
-  origin?: { x?: number; y?: number },
+  options?: { x?: number; y?: number; back?: boolean },
 ): Motion;

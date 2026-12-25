@@ -102,14 +102,17 @@
 }
 [data-prose] :where(h1) {
   font: var(--prose-h1);
+  font-variation-settings: var(--display-axes, normal);
   letter-spacing: var(--prose-h1-tracking);
 }
 [data-prose] :where(h2) {
   font: var(--prose-h2);
+  font-variation-settings: var(--display-axes, normal);
   letter-spacing: var(--prose-h2-tracking);
 }
 [data-prose] :where(h3) {
   font: var(--prose-h3);
+  font-variation-settings: var(--display-axes, normal);
   letter-spacing: var(--prose-h3-tracking);
 }
 [data-prose] :where(h4) {
@@ -124,6 +127,7 @@
 }
 [data-prose='compact'] :where(h1) {
   font: var(--prose-h3);
+  font-variation-settings: var(--display-axes, normal);
   letter-spacing: var(--prose-h3-tracking);
 }
 [data-prose='compact'] :where(h2, h3, h4) {

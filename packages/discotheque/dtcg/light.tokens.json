@@ -51,22 +51,22 @@
     "radius-s": {
       "$description": "Kbd boxes, link chips, thumbnails in rows.",
       "$type": "dimension",
-      "$value": { "value": 8, "unit": "px" }
+      "$value": { "value": 3, "unit": "px" }
     },
     "radius-m": {
       "$description": "Inputs, list containers, sub-field rows.",
       "$type": "dimension",
-      "$value": { "value": 14, "unit": "px" }
+      "$value": { "value": 4, "unit": "px" }
     },
     "radius-l": {
       "$description": "Cards, tiles, panels.",
       "$type": "dimension",
-      "$value": { "value": 22, "unit": "px" }
+      "$value": { "value": 6, "unit": "px" }
     },
     "radius-xl": {
       "$description": "Dialogs and the command palette.",
       "$type": "dimension",
-      "$value": { "value": 26, "unit": "px" }
+      "$value": { "value": 6, "unit": "px" }
     },
     "radius-pill": {
       "$description": "Buttons, pills, segmented controls, avatars.",
@@ -76,29 +76,29 @@
     "radius-button": {
       "$description": "Corner of buttons.",
       "$type": "dimension",
-      "$value": "{radius.radius-pill}"
+      "$value": { "value": 4, "unit": "px" }
     },
     "radius-badge": {
       "$description": "Corner of badges and pills.",
       "$type": "dimension",
-      "$value": "{radius.radius-pill}"
+      "$value": { "value": 3, "unit": "px" }
     }
   },
   "border": {
     "border-object": {
       "$description": "Outline of every card, input, button and pill.",
       "$type": "dimension",
-      "$value": { "value": 2, "unit": "px" }
+      "$value": { "value": 1, "unit": "px" }
     },
     "border-strong": {
       "$description": "Dialogs, palette, selected presence ring.",
       "$type": "dimension",
-      "$value": { "value": 3, "unit": "px" }
+      "$value": { "value": 2, "unit": "px" }
     },
     "border-field": {
       "$description": "Width of a text input's edge.",
       "$type": "dimension",
-      "$value": { "value": 1.5, "unit": "px" }
+      "$value": { "value": 1, "unit": "px" }
     }
   },
   "duration": {
@@ -110,17 +110,17 @@
     "duration-pop": {
       "$description": "Things you caused appearing: ticks, chips, popovers.",
       "$type": "duration",
-      "$value": { "value": 320, "unit": "ms" }
+      "$value": { "value": 220, "unit": "ms" }
     },
     "duration-glide": {
       "$description": "Panels and drawers sliding, list items moving.",
       "$type": "duration",
-      "$value": { "value": 360, "unit": "ms" }
+      "$value": { "value": 280, "unit": "ms" }
     },
     "duration-drift": {
       "$description": "Things arriving on their own: presence, live updates, page transitions.",
       "$type": "duration",
-      "$value": { "value": 600, "unit": "ms" }
+      "$value": { "value": 480, "unit": "ms" }
     },
     "duration-pen": {
       "$description": "Lines that draw themselves: ticks, underlines, rings, the seal.",
@@ -132,7 +132,7 @@
     "ease-spring": {
       "$description": "Snap and pop: a small overshoot. Motion spring: stiffness 400, damping 22.",
       "$type": "cubicBezier",
-      "$value": [0.3, 1.6, 0.5, 1]
+      "$value": [0.3, 1.2, 0.5, 1]
     },
     "ease-glide": {
       "$description": "Glide: fast out, soft landing.",
@@ -164,7 +164,14 @@
     "font-body": {
       "$description": "Body and UI text.",
       "$type": "fontFamily",
-      "$value": ["Karla Variable", "Karla", "Avenir Next", "Segoe UI", "system-ui", "sans-serif"]
+      "$value": [
+        "Archivo Variable",
+        "Archivo",
+        "Helvetica Neue",
+        "Segoe UI",
+        "system-ui",
+        "sans-serif"
+      ]
     },
     "font-mono": {
       "$description": "Code, ids, keys and keyboard hints.",
@@ -186,7 +193,7 @@
     "font-empty": {
       "$description": "Empty states.",
       "$type": "fontFamily",
-      "$value": ["Bagel Fat One", "Karla", "system-ui", "sans-serif"]
+      "$value": ["Fraunces Variable", "Fraunces", "Iowan Old Style", "Georgia", "serif"]
     },
     "font-typewriter": {
       "$description": "Memo-style cards.",
@@ -200,10 +207,10 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-display}",
-        "fontSize": { "value": 96, "unit": "px" },
-        "fontWeight": 900,
-        "lineHeight": 0.9,
-        "letterSpacing": { "value": -2.88, "unit": "px" }
+        "fontSize": { "value": 56, "unit": "px" },
+        "fontWeight": 700,
+        "lineHeight": 1,
+        "letterSpacing": { "value": -1.12, "unit": "px" }
       }
     },
     "text-page-title": {
@@ -211,10 +218,10 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-display}",
-        "fontSize": { "value": 56, "unit": "px" },
-        "fontWeight": 800,
-        "lineHeight": 0.95,
-        "letterSpacing": { "value": -1.12, "unit": "px" }
+        "fontSize": { "value": 38, "unit": "px" },
+        "fontWeight": 700,
+        "lineHeight": 1.05,
+        "letterSpacing": { "value": -0.57, "unit": "px" }
       }
     },
     "text-title": {
@@ -222,10 +229,10 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-display}",
-        "fontSize": { "value": 34, "unit": "px" },
-        "fontWeight": 800,
-        "lineHeight": 1.05,
-        "letterSpacing": { "value": -0.34, "unit": "px" }
+        "fontSize": { "value": 26, "unit": "px" },
+        "fontWeight": 700,
+        "lineHeight": 1.15,
+        "letterSpacing": { "value": -0.26, "unit": "px" }
       }
     },
     "text-section": {
@@ -233,9 +240,9 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-display}",
-        "fontSize": { "value": 24, "unit": "px" },
-        "fontWeight": 700,
-        "lineHeight": 1.15,
+        "fontSize": { "value": 20, "unit": "px" },
+        "fontWeight": 600,
+        "lineHeight": 1.25,
         "letterSpacing": { "value": 0, "unit": "px" }
       }
     },
@@ -244,9 +251,9 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-display}",
-        "fontSize": { "value": 20, "unit": "px" },
-        "fontWeight": 700,
-        "lineHeight": 1.2,
+        "fontSize": { "value": 17, "unit": "px" },
+        "fontWeight": 600,
+        "lineHeight": 1.3,
         "letterSpacing": { "value": 0, "unit": "px" }
       }
     },
@@ -278,7 +285,7 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-body}",
-        "fontSize": { "value": 16, "unit": "px" },
+        "fontSize": { "value": 15, "unit": "px" },
         "fontWeight": 400,
         "lineHeight": 1.55,
         "letterSpacing": { "value": 0, "unit": "px" }
@@ -289,8 +296,8 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-body}",
-        "fontSize": { "value": 16, "unit": "px" },
-        "fontWeight": 700,
+        "fontSize": { "value": 15, "unit": "px" },
+        "fontWeight": 600,
         "lineHeight": 1.55,
         "letterSpacing": { "value": 0, "unit": "px" }
       }
@@ -300,7 +307,7 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-body}",
-        "fontSize": { "value": 14, "unit": "px" },
+        "fontSize": { "value": 13.5, "unit": "px" },
         "fontWeight": 400,
         "lineHeight": 1.5,
         "letterSpacing": { "value": 0, "unit": "px" }
@@ -312,9 +319,9 @@
       "$value": {
         "fontFamily": "{font.font-body}",
         "fontSize": { "value": 12, "unit": "px" },
-        "fontWeight": 700,
+        "fontWeight": 600,
         "lineHeight": 1.3,
-        "letterSpacing": { "value": 1.44, "unit": "px" }
+        "letterSpacing": { "value": 0.6, "unit": "px" }
       }
     },
     "text-code": {
@@ -355,9 +362,9 @@
       "$type": "typography",
       "$value": {
         "fontFamily": "{font.font-empty}",
-        "fontSize": { "value": 38, "unit": "px" },
-        "fontWeight": 400,
-        "lineHeight": 1,
+        "fontSize": { "value": 28, "unit": "px" },
+        "fontWeight": 700,
+        "lineHeight": 1.15,
         "letterSpacing": { "value": 0, "unit": "px" }
       }
     }
@@ -369,12 +376,12 @@
       "$value": {
         "color": {
           "colorSpace": "srgb",
-          "components": [0.2314, 0.1412, 0.0863],
+          "components": [0.1216, 0.0941, 0.0745],
           "alpha": 1,
-          "hex": "#3b2416"
+          "hex": "#1f1813"
         },
-        "offsetX": { "value": 3, "unit": "px" },
-        "offsetY": { "value": 3, "unit": "px" },
+        "offsetX": { "value": 2, "unit": "px" },
+        "offsetY": { "value": 2, "unit": "px" },
         "blur": { "value": 0, "unit": "px" },
         "spread": { "value": 0, "unit": "px" }
       }
@@ -385,12 +392,12 @@
       "$value": {
         "color": {
           "colorSpace": "srgb",
-          "components": [0.2314, 0.1412, 0.0863],
+          "components": [0.1216, 0.0941, 0.0745],
           "alpha": 1,
-          "hex": "#3b2416"
+          "hex": "#1f1813"
         },
-        "offsetX": { "value": 4, "unit": "px" },
-        "offsetY": { "value": 4, "unit": "px" },
+        "offsetX": { "value": 3, "unit": "px" },
+        "offsetY": { "value": 3, "unit": "px" },
         "blur": { "value": 0, "unit": "px" },
         "spread": { "value": 0, "unit": "px" }
       }
@@ -401,12 +408,12 @@
       "$value": {
         "color": {
           "colorSpace": "srgb",
-          "components": [0.2314, 0.1412, 0.0863],
+          "components": [0.1216, 0.0941, 0.0745],
           "alpha": 1,
-          "hex": "#3b2416"
+          "hex": "#1f1813"
         },
-        "offsetX": { "value": 8, "unit": "px" },
-        "offsetY": { "value": 8, "unit": "px" },
+        "offsetX": { "value": 6, "unit": "px" },
+        "offsetY": { "value": 6, "unit": "px" },
         "blur": { "value": 0, "unit": "px" },
         "spread": { "value": 0, "unit": "px" }
       }
@@ -417,12 +424,12 @@
       "$value": {
         "color": {
           "colorSpace": "srgb",
-          "components": [0.2314, 0.1412, 0.0863],
-          "alpha": 0.35,
-          "hex": "#3b2416"
+          "components": [0.1216, 0.0941, 0.0745],
+          "alpha": 0.28,
+          "hex": "#1f1813"
         },
-        "offsetX": { "value": 10, "unit": "px" },
-        "offsetY": { "value": 14, "unit": "px" },
+        "offsetX": { "value": 8, "unit": "px" },
+        "offsetY": { "value": 10, "unit": "px" },
         "blur": { "value": 0, "unit": "px" },
         "spread": { "value": 0, "unit": "px" }
       }
@@ -433,12 +440,12 @@
       "$value": {
         "color": {
           "colorSpace": "srgb",
-          "components": [0.8824, 0.6549, 0.1882],
+          "components": [0.9255, 0.6902, 0.1804],
           "alpha": 1,
-          "hex": "#e1a730"
+          "hex": "#ecb02e"
         },
-        "offsetX": { "value": 4, "unit": "px" },
-        "offsetY": { "value": 4, "unit": "px" },
+        "offsetX": { "value": 3, "unit": "px" },
+        "offsetY": { "value": 3, "unit": "px" },
         "blur": { "value": 0, "unit": "px" },
         "spread": { "value": 0, "unit": "px" }
       }
@@ -480,7 +487,7 @@
       "$type": "color",
       "$value": "{color.on-mustard}"
     },
-    "link": { "$description": "Links in text.", "$type": "color", "$value": "{color.rust}" },
+    "link": { "$description": "Links in text.", "$type": "color", "$value": "{color.action}" },
     "inverse": {
       "$description": "Toasts, tooltips and the offline banner: the one dark-on-light (or light-on-dark) object. Discothèque role: chocolate.",
       "$type": "color",
@@ -511,9 +518,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9686, 0.9216, 0.8157],
+        "components": [0.9608, 0.9451, 0.9098],
         "alpha": 1,
-        "hex": "#f7ebd0"
+        "hex": "#f5f1e8"
       }
     },
     "paper-raised": {
@@ -521,9 +528,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [1, 0.9804, 0.9412],
+        "components": [1, 0.9922, 0.9725],
         "alpha": 1,
-        "hex": "#fffaf0"
+        "hex": "#fffdf8"
       }
     },
     "paper-sunk": {
@@ -531,9 +538,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9373, 0.8745, 0.7373],
+        "components": [0.9137, 0.8902, 0.8353],
         "alpha": 1,
-        "hex": "#efdfbc"
+        "hex": "#e9e3d5"
       }
     },
     "paper-tint": {
@@ -541,9 +548,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9843, 0.9373, 0.8392],
+        "components": [0.9451, 0.9216, 0.8706],
         "alpha": 1,
-        "hex": "#fbefd6"
+        "hex": "#f1ebde"
       }
     },
     "field": {
@@ -552,53 +559,53 @@
       "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff" }
     },
     "ink": {
-      "$description": "Primary text and the 2px outline of every object (cards, dialogs, tables, buttons). 12:1 on paper.",
+      "$description": "Primary text, and in Lights on the outline of every object (cards, dialogs, tables, buttons).",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1216, 0.0941, 0.0745],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1f1813"
       }
     },
     "ink-muted": {
-      "$description": "Secondary text, metadata, labels. ≥6:1 on paper and paper-raised in both themes.",
+      "$description": "Secondary text, metadata, labels.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.4196, 0.3098, 0.2118],
+        "components": [0.3412, 0.2941, 0.251],
         "alpha": 1,
-        "hex": "#6b4f36"
+        "hex": "#574b40"
       }
     },
     "ink-subtle": {
-      "$description": "Placeholders, drag grips, disabled text. Still ≥5:1; never for the only copy of an instruction.",
+      "$description": "Placeholders, drag grips, disabled text; never for the only copy of an instruction.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.4784, 0.3647, 0.2588],
+        "components": [0.4157, 0.3647, 0.3137],
         "alpha": 1,
-        "hex": "#7a5d42"
+        "hex": "#6a5d50"
       }
     },
     "rule": {
-      "$description": "Dotted dividers between rows and fields (2px dotted). Decorative only.",
+      "$description": "Hairline dividers between rows and fields (1px solid). Decorative only.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.851, 0.7686, 0.6039],
+        "components": [0.8392, 0.8, 0.7294],
         "alpha": 1,
-        "hex": "#d9c49a"
+        "hex": "#d6ccba"
       }
     },
     "ink-line": {
-      "$description": "The 1.5px edge of text inputs, search boxes and editors; ink on hover and focus. Objects keep ink. ≥3:1 on field, paper and paper-sunk in both themes.",
+      "$description": "The 1px edge of text inputs, search boxes and editors; ink on hover and focus. ≥3:1 on field, paper and paper-sunk in both themes.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.5412, 0.4667, 0.3882],
+        "components": [0.498, 0.4471, 0.3882],
         "alpha": 1,
-        "hex": "#8a7763"
+        "hex": "#7f7263"
       }
     },
     "chocolate": {
@@ -606,9 +613,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1098, 0.0824, 0.0706],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1c1512"
       }
     },
     "chocolate-soft": {
@@ -616,19 +623,19 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.3529, 0.2196, 0.1333],
+        "components": [0.1647, 0.1294, 0.1059],
         "alpha": 1,
-        "hex": "#5a3822"
+        "hex": "#2a211b"
       }
     },
     "on-chocolate": {
-      "$description": "Text on chocolate and chocolate-soft (12:1).",
+      "$description": "Text on chocolate and chocolate-soft.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9686, 0.9216, 0.8157],
+        "components": [0.9725, 0.949, 0.902],
         "alpha": 1,
-        "hex": "#f7ebd0"
+        "hex": "#f8f2e6"
       }
     },
     "on-chocolate-muted": {
@@ -636,9 +643,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9137, 0.8392, 0.6902],
+        "components": [0.7961, 0.7412, 0.6588],
         "alpha": 1,
-        "hex": "#e9d6b0"
+        "hex": "#cbbda8"
       }
     },
     "code": {
@@ -646,9 +653,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1098, 0.0824, 0.0706],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1c1512"
       }
     },
     "on-code": {
@@ -656,9 +663,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9686, 0.9216, 0.8157],
+        "components": [0.9725, 0.949, 0.902],
         "alpha": 1,
-        "hex": "#f7ebd0"
+        "hex": "#f8f2e6"
       }
     },
     "on-code-muted": {
@@ -666,9 +673,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9137, 0.8392, 0.6902],
+        "components": [0.7961, 0.7412, 0.6588],
         "alpha": 1,
-        "hex": "#e9d6b0"
+        "hex": "#cbbda8"
       }
     },
     "code-rule": {
@@ -676,9 +683,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.3529, 0.2196, 0.1333],
+        "components": [0.2275, 0.1843, 0.1529],
         "alpha": 1,
-        "hex": "#5a3822"
+        "hex": "#3a2f27"
       }
     },
     "code-keyword": {
@@ -686,9 +693,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8824, 0.6549, 0.1882],
+        "components": [0.9255, 0.6902, 0.1804],
         "alpha": 1,
-        "hex": "#e1a730"
+        "hex": "#ecb02e"
       }
     },
     "code-string": {
@@ -716,29 +723,29 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8824, 0.6549, 0.1882],
+        "components": [0.9255, 0.6902, 0.1804],
         "alpha": 1,
-        "hex": "#e1a730"
+        "hex": "#ecb02e"
       }
     },
     "mustard": {
-      "$description": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with ink text (6.7:1). A big 'needs you' panel takes panel-highlight.",
+      "$description": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with on-mustard text. A big 'needs you' panel takes panel-highlight.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8824, 0.6549, 0.1882],
+        "components": [0.9255, 0.6902, 0.1804],
         "alpha": 1,
-        "hex": "#e1a730"
+        "hex": "#ecb02e"
       }
     },
     "on-mustard": {
-      "$description": "Text on mustard in both themes (6.7:1).",
+      "$description": "Text on mustard in both themes.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1216, 0.0941, 0.0745],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1f1813"
       }
     },
     "mustard-soft": {
@@ -746,9 +753,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [1, 0.9451, 0.7804],
+        "components": [0.9843, 0.9333, 0.7882],
         "alpha": 1,
-        "hex": "#fff1c7"
+        "hex": "#fbeec9"
       }
     },
     "panel-highlight": {
@@ -756,29 +763,29 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8824, 0.6549, 0.1882],
+        "components": [0.9255, 0.6902, 0.1804],
         "alpha": 1,
-        "hex": "#e1a730"
+        "hex": "#ecb02e"
       }
     },
     "on-panel-highlight": {
-      "$description": "Text on panel-highlight: on-mustard in Lights on (6.7:1), ink in Lights off.",
+      "$description": "Text on panel-highlight: on-mustard in Lights on, ink in Lights off.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1216, 0.0941, 0.0745],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1f1813"
       }
     },
     "orange": {
-      "$description": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons (3.7:1).",
+      "$description": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.851, 0.3843, 0.1686],
+        "components": [0.8627, 0.3529, 0.1412],
         "alpha": 1,
-        "hex": "#d9622b"
+        "hex": "#dc5a24"
       }
     },
     "action": {
@@ -786,24 +793,24 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.7216, 0.2863, 0.102],
+        "components": [0.7059, 0.2196, 0.0588],
         "alpha": 1,
-        "hex": "#b8491a"
+        "hex": "#b4380f"
       }
     },
     "on-action": {
-      "$description": "Text on action: 5.2:1 light, 6.4:1 dark.",
+      "$description": "Text on action and success.",
       "$type": "color",
       "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff" }
     },
     "rust": {
-      "$description": "Danger and errors: text on paper (5.2:1), deletions in diffs, stamps, links.",
+      "$description": "Danger and errors: text on paper, deletions in diffs, stamps. A true red, so an error never reads as the vermilion of an action.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.6588, 0.251, 0.102],
+        "components": [0.6392, 0.1373, 0.1098],
         "alpha": 1,
-        "hex": "#a8401a"
+        "hex": "#a3231c"
       }
     },
     "rust-soft": {
@@ -811,9 +818,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9843, 0.902, 0.8627],
+        "components": [0.9765, 0.8863, 0.8627],
         "alpha": 1,
-        "hex": "#fbe6dc"
+        "hex": "#f9e2dc"
       }
     },
     "avocado": {
@@ -827,23 +834,23 @@
       }
     },
     "on-avocado": {
-      "$description": "Large text on avocado: ink in Lights on (3.8:1), Lights-off paper in Lights off (7.7:1), where cream ink would be 2.0:1.",
+      "$description": "Large text on avocado: ink in Lights on, Lights-off paper in Lights off.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.2314, 0.1412, 0.0863],
+        "components": [0.1216, 0.0941, 0.0745],
         "alpha": 1,
-        "hex": "#3b2416"
+        "hex": "#1f1813"
       }
     },
     "success": {
-      "$description": "Live status pill and success buttons. White text on it in light (6.4:1), paper text in dark.",
+      "$description": "Live status pill and success buttons, with on-action text.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.3373, 0.3961, 0.1216],
+        "components": [0.2824, 0.3804, 0.1137],
         "alpha": 1,
-        "hex": "#56651f"
+        "hex": "#48611d"
       }
     },
     "success-soft": {
@@ -851,19 +858,19 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.9059, 0.9294, 0.8118],
+        "components": [0.8941, 0.9216, 0.8118],
         "alpha": 1,
-        "hex": "#e7edcf"
+        "hex": "#e4ebcf"
       }
     },
     "warning-ink": {
-      "$description": "Warning text on paper (5.2:1): suggestions, counters near their limit.",
+      "$description": "Warning text on paper: suggestions, counters near their limit.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.5294, 0.3412, 0],
+        "components": [0.4863, 0.3137, 0],
         "alpha": 1,
-        "hex": "#875700"
+        "hex": "#7c5000"
       }
     },
     "teal": {
@@ -881,9 +888,9 @@
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8627, 0.9216, 0.9373],
+        "components": [0.8588, 0.9137, 0.9255],
         "alpha": 1,
-        "hex": "#dcebef"
+        "hex": "#dbe9ec"
       }
     },
     "plum": {
@@ -897,13 +904,13 @@
       }
     },
     "focus": {
-      "$description": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is 1.8:1 on Lights-on paper.",
+      "$description": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is too faint on Lights-on paper.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
-        "components": [0.8824, 0.6549, 0.1882],
+        "components": [0.9255, 0.6902, 0.1804],
         "alpha": 1,
-        "hex": "#e1a730"
+        "hex": "#ecb02e"
       }
     },
     "on-plum": {
@@ -916,12 +923,12 @@
     "stripe-band": {
       "$description": "Height of each of the four rainbow stripes under the top bar.",
       "$type": "dimension",
-      "$value": { "value": 6, "unit": "px" }
+      "$value": { "value": 3, "unit": "px" }
     },
     "press": {
       "$description": "How far a primary button travels into its shadow when pressed.",
       "$type": "dimension",
-      "$value": { "value": 3, "unit": "px" }
+      "$value": { "value": 2, "unit": "px" }
     },
     "lift": {
       "$description": "How far a hovered object rises.",
@@ -931,7 +938,7 @@
     "ui-size": {
       "$description": "Default size of UI text.",
       "$type": "dimension",
-      "$value": { "value": 16, "unit": "px" }
+      "$value": { "value": 15, "unit": "px" }
     },
     "gutter": {
       "$description": "The page's side margin: --space-4 on phones, --space-6 from the medium breakpoint.",
@@ -942,6 +949,56 @@
       "$description": "The gap between a page's major regions.",
       "$type": "dimension",
       "$value": "{spacing.space-10}"
+    },
+    "r-pill": {
+      "$description": "The corner a look uses where component CSS writes `border-radius: var(--r-pill, 999px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 4, "unit": "px" }
+    },
+    "h-60": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-60, 60px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 52, "unit": "px" }
+    },
+    "h-44": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-44, 44px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 38, "unit": "px" }
+    },
+    "h-42": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-42, 42px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 38, "unit": "px" }
+    },
+    "h-40": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-40, 40px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 36, "unit": "px" }
+    },
+    "h-36": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-36, 36px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 32, "unit": "px" }
+    },
+    "h-34": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-34, 34px)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 30, "unit": "px" }
+    },
+    "h-nav": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-nav, …)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 34, "unit": "px" }
+    },
+    "h-bar": {
+      "$description": "The height a look uses where component CSS writes `min-height: var(--h-bar, …)`. A look that doesn't set it gets the fallback.",
+      "$type": "dimension",
+      "$value": { "value": 8, "unit": "px" }
+    },
+    "p-field": {
+      "$description": "The space above and below the text of a field. Write `padding-block: var(--p-field, 9px)`.",
+      "$type": "dimension",
+      "$value": { "value": 5, "unit": "px" }
     }
   }
 }

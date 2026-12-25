@@ -520,7 +520,7 @@
       "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff" }
     },
     "ink": {
-      "$description": "Primary text and the 2px outline of every object (cards, dialogs, tables, buttons). 12:1 on paper.",
+      "$description": "Primary text, and in Lights on the outline of every object (cards, dialogs, tables, buttons).",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -530,7 +530,7 @@
       }
     },
     "ink-muted": {
-      "$description": "Secondary text, metadata, labels. ≥6:1 on paper and paper-raised in both themes.",
+      "$description": "Secondary text, metadata, labels.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -540,7 +540,7 @@
       }
     },
     "ink-subtle": {
-      "$description": "Placeholders, drag grips, disabled text. Still ≥5:1; never for the only copy of an instruction.",
+      "$description": "Placeholders, drag grips, disabled text; never for the only copy of an instruction.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -550,7 +550,7 @@
       }
     },
     "rule": {
-      "$description": "Dotted dividers between rows and fields (2px dotted). Decorative only.",
+      "$description": "Hairline dividers between rows and fields (1px solid). Decorative only.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -560,7 +560,7 @@
       }
     },
     "ink-line": {
-      "$description": "The 1.5px edge of text inputs, search boxes and editors; ink on hover and focus. Objects keep ink. ≥3:1 on field, paper and paper-sunk in both themes.",
+      "$description": "The 1px edge of text inputs, search boxes and editors; ink on hover and focus. ≥3:1 on field, paper and paper-sunk in both themes.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -590,7 +590,7 @@
       }
     },
     "on-chocolate": {
-      "$description": "Text on chocolate and chocolate-soft (12:1).",
+      "$description": "Text on chocolate and chocolate-soft.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -690,7 +690,7 @@
       }
     },
     "mustard": {
-      "$description": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with ink text (6.7:1). A big 'needs you' panel takes panel-highlight.",
+      "$description": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with on-mustard text. A big 'needs you' panel takes panel-highlight.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -700,7 +700,7 @@
       }
     },
     "on-mustard": {
-      "$description": "Text on mustard in both themes (6.7:1).",
+      "$description": "Text on mustard in both themes.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -730,7 +730,7 @@
       }
     },
     "on-panel-highlight": {
-      "$description": "Text on panel-highlight: on-mustard in Lights on (6.7:1), ink in Lights off.",
+      "$description": "Text on panel-highlight: on-mustard in Lights on, ink in Lights off.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -740,7 +740,7 @@
       }
     },
     "orange": {
-      "$description": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons (3.7:1).",
+      "$description": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -760,12 +760,12 @@
       }
     },
     "on-action": {
-      "$description": "Text on action: 5.2:1 light, 6.4:1 dark.",
+      "$description": "Text on action and success.",
       "$type": "color",
       "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff" }
     },
     "rust": {
-      "$description": "Danger and errors: text on paper (5.2:1), deletions in diffs, stamps, links.",
+      "$description": "Danger and errors: text on paper, deletions in diffs, stamps. A true red, so an error never reads as the vermilion of an action.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -795,12 +795,12 @@
       }
     },
     "on-avocado": {
-      "$description": "Large text on avocado: ink in Lights on (3.8:1), Lights-off paper in Lights off (7.7:1), where cream ink would be 2.0:1.",
+      "$description": "Large text on avocado: ink in Lights on, Lights-off paper in Lights off.",
       "$type": "color",
       "$value": { "colorSpace": "srgb", "components": [1, 1, 1], "alpha": 1, "hex": "#ffffff" }
     },
     "success": {
-      "$description": "Live status pill and success buttons. White text on it in light (6.4:1), paper text in dark.",
+      "$description": "Live status pill and success buttons, with on-action text.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -820,7 +820,7 @@
       }
     },
     "warning-ink": {
-      "$description": "Warning text on paper (5.2:1): suggestions, counters near their limit.",
+      "$description": "Warning text on paper: suggestions, counters near their limit.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",
@@ -860,7 +860,7 @@
       }
     },
     "focus": {
-      "$description": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is 1.8:1 on Lights-on paper.",
+      "$description": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is too faint on Lights-on paper.",
       "$type": "color",
       "$value": {
         "colorSpace": "srgb",

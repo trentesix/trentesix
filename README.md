@@ -9,7 +9,7 @@ CSS, for any page built with a bundler.
 | Package                  | What it is                                                                                                                     |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
 | `@trentesix/core`        | The base every look starts from, the moments, the motion helper, the contrast checker, the stylelint rules and the editor help |
-| `@trentesix/discotheque` | The default look: print you can touch. Warm paper, thick ink outlines, hard offset shadows, a serif for display                |
+| `@trentesix/discotheque` | The default look: a well-set printed page. Ivory paper and warm black, square-cut corners, thin ink outlines, a sharp serif    |
 | `@trentesix/folio`       | Calm and conventional: cool greys, 1px borders, soft shadows, one sans-serif                                                   |
 | `@trentesix/devis`       | The quote tool's look: a worksite's structure with bank-note green and serif money; a notary's seal                            |
 | `@trentesix/relais`      | The email desk's look: postal navy on blue-grey paper, the airmail stripe; a postmark                                          |

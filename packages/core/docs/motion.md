@@ -2,7 +2,7 @@
 
 Everything that moves in an app built on Trentesix, by name. Each look moves with its own character:
 
-- **Discothèque** is print you can touch: things pop, thud and bounce once.
+- **Discothèque** is print you can touch: things pop and thud, and land firmly.
 - **Folio** is ink that draws itself: calm and quick, nothing bounces, and each moment has one
   flourish (a tick, an edge line or a ring that writes itself).
 - **Relais** is the post: calm and firm like Folio, with no bounce, tilt or shake, and two postal
@@ -35,11 +35,11 @@ way.
 | Variable                                      | Discothèque       | Folio            | Devis             | Relais               | Use                              |
 | --------------------------------------------- | ----------------- | ---------------- | ----------------- | -------------------- | -------------------------------- |
 | `--duration-snap`, `--ease-spring`            | 120 ms, overshoot | 100 ms, standard | 100 ms, overshoot | 100 ms, no overshoot | presses, hovers, toggles         |
-| `--duration-pop`                              | 320 ms            | 150 ms           | 180 ms            | 200 ms               | menus, popovers, chips appearing |
-| `--duration-glide`, `--ease-glide`            | 360 ms            | 250 ms           | 260 ms            | 280 ms               | panels, drawers, rows moving     |
-| `--duration-drift`, `--ease-drift`            | 600 ms            | 400 ms           | 420 ms            | 460 ms               | things arriving on their own     |
-| `--spring-pop`, `--spring-pop-duration`       | spring 400/22     | spring 380/36    | spring 420/30     | spring 360/38        | things you caused appearing      |
-| `--spring-settle`, `--spring-settle-duration` | spring 420/20     | spring 520/42    | spring 520/40     | spring 460/46        | things landing after a move      |
+| `--duration-pop`                              | 220 ms            | 150 ms           | 180 ms            | 200 ms               | menus, popovers, chips appearing |
+| `--duration-glide`, `--ease-glide`            | 280 ms            | 250 ms           | 260 ms            | 280 ms               | panels, drawers, rows moving     |
+| `--duration-drift`, `--ease-drift`            | 480 ms            | 400 ms           | 420 ms            | 460 ms               | things arriving on their own     |
+| `--spring-pop`, `--spring-pop-duration`       | spring 420/32     | spring 380/36    | spring 420/30     | spring 360/38        | things you caused appearing      |
+| `--spring-settle`, `--spring-settle-duration` | spring 460/34     | spring 520/42    | spring 520/40     | spring 460/46        | things landing after a move      |
 | `--ease-pen`, `--duration-pen`                | 340 ms            | 420 ms           | 380 ms            | 420 ms               | lines that draw themselves       |
 | `--ease-shake`                                | shake curve       | (same)           | (same)            | (same)               | error shake only (Discothèque)   |
 
@@ -320,7 +320,7 @@ in [Arriving and leaving](#arriving-and-leaving).
 | `bin`          | Rows in every list    | `bin(row)`: the row slides out and the gap closes; undo, `bin(row, {back: true})`, brings it back, then mark it with a `change-mark`.                                                                                                      |
 | `lift`         | Sortable lists        | `data-state="lifted"`: the row rises and tilts (Discothèque) or lifts 1.5% with a shadow (Folio).                                                                                                                                          |
 | `wait`         | Skeleton              | appears only after 200 ms, so fast loads show no skeleton at all; parts `bone` shimmer, and stop under reduced motion.                                                                                                                     |
-| `lights`       | Theme switch          | `switchLights(apply, {x, y})`: the new theme spreads as a circle from the switch (View Transitions); Folio and reduced motion cross-fade.                                                                                                  |
+| `lights`       | Theme switch          | `switchLights(apply, {x, y, back})`: the new theme spreads as a circle from the switch (View Transitions); with `back`, for light to dark, the old one shrinks into it; Folio and reduced motion cross-fade.                               |
 
 ### Site
 
@@ -347,20 +347,20 @@ import {
 } from '@trentesix/core/motion';
 ```
 
-| Function                        | Does                                                                                                                                                                                                                                                                             |
-| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `reduced()`                     | whether motion is reduced right now (system setting or `data-motion`).                                                                                                                                                                                                           |
-| `play(el, frames, options)`     | `el.animate()` with the reduced-motion rule built in. `options.info: true` marks a timer or progress, left alone. `fill` defaults to `backwards`; the promise carries the Animation as `.animation`.                                                                             |
-| `spring(name, el?)`             | `{duration, easing}` of `pop`, `settle` or `pen` in the current look (the page's, or `el`'s own).                                                                                                                                                                                |
-| `slide(indicator, target)`      | moves a `slide` indicator to `target` (sets `--x` and `--w`).                                                                                                                                                                                                                    |
-| `count(el, value)`              | rolls a `counter` to `value`; returns a promise.                                                                                                                                                                                                                                 |
-| `flash(el)`                     | marks `el` with the `flash` moment, or plays it again if it's already marked; resolves when the colour has faded.                                                                                                                                                                |
-| `hold(button, {ms, onConfirm})` | press and hold to confirm, with Space and Enter; a click with no pointer or key (screen reader, voice control) starts the hold and lets it finish, Escape, blur or the tab hiding cancels it; a throwing `onConfirm` is reported with `reportError`; returns a cleanup function. |
-| `toastTimer(el)`                | resolves when the toast's timer bar runs out; the timer is the animation, so hovering pauses both, and so does a hidden tab.                                                                                                                                                     |
-| `flight(from, to)`              | flies `from`'s look into `to` (a cross-fading ghost); waits while one flight is still running.                                                                                                                                                                                   |
-| `growFrom(origin, view)`        | grows `view` out of `origin`'s box; `growFrom(origin, view, {back: true})` shrinks it back.                                                                                                                                                                                      |
-| `bin(row, {back})`              | slides the row out and closes its gap; resolves when done. `{back: true}` opens the gap and slides it back in.                                                                                                                                                                   |
-| `switchLights(apply, {x, y})`   | runs `apply()` inside a View Transition that spreads from (x, y); just calls `apply()` where unsupported.                                                                                                                                                                        |
+| Function                            | Does                                                                                                                                                                                                                                                                             |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `reduced()`                         | whether motion is reduced right now (system setting or `data-motion`).                                                                                                                                                                                                           |
+| `play(el, frames, options)`         | `el.animate()` with the reduced-motion rule built in. `options.info: true` marks a timer or progress, left alone. `fill` defaults to `backwards`; the promise carries the Animation as `.animation`.                                                                             |
+| `spring(name, el?)`                 | `{duration, easing}` of `pop`, `settle` or `pen` in the current look (the page's, or `el`'s own).                                                                                                                                                                                |
+| `slide(indicator, target)`          | moves a `slide` indicator to `target` (sets `--x` and `--w`).                                                                                                                                                                                                                    |
+| `count(el, value)`                  | rolls a `counter` to `value`; returns a promise.                                                                                                                                                                                                                                 |
+| `flash(el)`                         | marks `el` with the `flash` moment, or plays it again if it's already marked; resolves when the colour has faded.                                                                                                                                                                |
+| `hold(button, {ms, onConfirm})`     | press and hold to confirm, with Space and Enter; a click with no pointer or key (screen reader, voice control) starts the hold and lets it finish, Escape, blur or the tab hiding cancels it; a throwing `onConfirm` is reported with `reportError`; returns a cleanup function. |
+| `toastTimer(el)`                    | resolves when the toast's timer bar runs out; the timer is the animation, so hovering pauses both, and so does a hidden tab.                                                                                                                                                     |
+| `flight(from, to)`                  | flies `from`'s look into `to` (a cross-fading ghost); waits while one flight is still running.                                                                                                                                                                                   |
+| `growFrom(origin, view)`            | grows `view` out of `origin`'s box; `growFrom(origin, view, {back: true})` shrinks it back.                                                                                                                                                                                      |
+| `bin(row, {back})`                  | slides the row out and closes its gap; resolves when done. `{back: true}` opens the gap and slides it back in.                                                                                                                                                                   |
+| `switchLights(apply, {x, y, back})` | runs `apply()` inside a View Transition that spreads from (x, y), or with `{back: true}` shrinks the old page into it; just calls `apply()` where unsupported.                                                                                                                   |
 
 Everything returns promises that resolve when the motion is done (never rejects), so code can
 `await` a moment before moving on.

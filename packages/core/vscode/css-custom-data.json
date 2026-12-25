@@ -5,14 +5,14 @@
       "name": "--action",
       "description": {
         "kind": "markdown",
-        "value": "Primary buttons (Publish, Save, New). Pair with on-action.\n\n- Discothèque: Lights on `#b8491a`, Lights off `#e57a47`\n- Devis: Day `#0f5132`, Night `#74d1a0`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#1d3a8a`, Night `#8fb0ff`"
+        "value": "Primary buttons (Publish, Save, New). Pair with on-action.\n\n- Discothèque: Lights on `#b4380f`, Lights off `#f07a45`\n- Devis: Day `#0f5132`, Night `#74d1a0`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#1d3a8a`, Night `#8fb0ff`"
       }
     },
     {
       "name": "--avocado",
       "description": {
         "kind": "markdown",
-        "value": "Large fills for 'live' and success areas (tiles, stubs). Text on it: on-avocado, and only large (18.5px bold or 24px).\n\n- Discothèque: Lights on `#7a8b3a`, Lights off `#9db050`\n- Devis: Day `#2f7a50`, Night `#5dbb88`\n- Folio: Light `#18794e`, Dark `#5cc08f`\n- Relais: Day `#2f7a50`, Night `#6fd39a`"
+        "value": "Large fills for 'live' and success areas (tiles, stubs). Text on it: on-avocado, and only large (18.5px bold or 24px).\n\n- Discothèque: Lights on `#7a8b3a`, Lights off `#a0b254`\n- Devis: Day `#2f7a50`, Night `#5dbb88`\n- Folio: Light `#18794e`, Dark `#5cc08f`\n- Relais: Day `#2f7a50`, Night `#6fd39a`"
       }
     },
     {
@@ -26,49 +26,49 @@
       "name": "--border-field",
       "description": {
         "kind": "markdown",
-        "value": "Width of a text input's edge.\n\n- Discothèque: `1.5px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `1px`"
+        "value": "Width of a text input's edge.\n\n- Discothèque: `1px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `1px`"
       }
     },
     {
       "name": "--border-object",
       "description": {
         "kind": "markdown",
-        "value": "Outline of every card, input, button and pill.\n\n- Discothèque: `2px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `1px`"
+        "value": "Outline of every card, input, button and pill.\n\n- Discothèque: `1px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `1px`"
       }
     },
     {
       "name": "--border-strong",
       "description": {
         "kind": "markdown",
-        "value": "Dialogs, palette, selected presence ring.\n\n- Discothèque: `3px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `2px`"
+        "value": "Dialogs, palette, selected presence ring.\n\n- Discothèque: `2px`\n- Devis: `2px`\n- Folio: `1px`\n- Relais: `2px`"
       }
     },
     {
       "name": "--chocolate",
       "description": {
         "kind": "markdown",
-        "value": "Top bar, command palette shadow, toasts, the offline banner. Code wells have --code.\n\n- Discothèque: Lights on `#3b2416`, Lights off `#0e0805`\n- Devis: Day `#13241d`, Night `#060b08`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#14213d`, Night `#060a14`"
+        "value": "Top bar, command palette shadow, toasts, the offline banner. Code wells have --code.\n\n- Discothèque: Lights on `#1c1512`, Lights off `#0b0908`\n- Devis: Day `#13241d`, Night `#060b08`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#14213d`, Night `#060a14`"
       }
     },
     {
       "name": "--chocolate-soft",
       "description": {
         "kind": "markdown",
-        "value": "Sidebar ground; inputs inside the top bar.\n\n- Discothèque: Lights on `#5a3822`, Lights off `#160d07`\n- Devis: Day `#1c3329`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#1d2c4f`, Night `#0c1222`"
+        "value": "Sidebar ground; inputs inside the top bar.\n\n- Discothèque: Lights on `#2a211b`, Lights off `#120f0d`\n- Devis: Day `#1c3329`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#1d2c4f`, Night `#0c1222`"
       }
     },
     {
       "name": "--code",
       "description": {
         "kind": "markdown",
-        "value": "Code wells: blocks of code, terminals, requests and answers. Dark in both themes, so code reads the same everywhere.\n\n- Discothèque: Lights on `#3b2416`, Lights off `#0e0805`\n- Devis: Day `#13241d`, Night `#060b08`\n- Folio: `#1a2029`\n- Relais: Day `#14213d`, Night `#060a14`"
+        "value": "Code wells: blocks of code, terminals, requests and answers. Dark in both themes, so code reads the same everywhere.\n\n- Discothèque: Lights on `#1c1512`, Lights off `#0b0908`\n- Devis: Day `#13241d`, Night `#060b08`\n- Folio: `#1a2029`\n- Relais: Day `#14213d`, Night `#060a14`"
       }
     },
     {
       "name": "--code-focus",
       "description": {
         "kind": "markdown",
-        "value": "The focus ring on controls inside a code well (draw it without --focus-edge there).\n\n- Discothèque: `#e1a730`\n- Devis: `#ffd23f`\n- Folio: `#6ea0f2`\n- Relais: `#ff9aa8`"
+        "value": "The focus ring on controls inside a code well (draw it without --focus-edge there).\n\n- Discothèque: `#ecb02e`\n- Devis: `#ffd23f`\n- Folio: `#6ea0f2`\n- Relais: `#ff9aa8`"
       }
     },
     {
@@ -82,14 +82,14 @@
       "name": "--code-keyword",
       "description": {
         "kind": "markdown",
-        "value": "Keywords, keys and the line being pointed at in a code well.\n\n- Discothèque: `#e1a730`\n- Devis: `#ffd23f`\n- Folio: `#8db4f5`\n- Relais: `#ff9aa8`"
+        "value": "Keywords, keys and the line being pointed at in a code well.\n\n- Discothèque: `#ecb02e`\n- Devis: `#ffd23f`\n- Folio: `#8db4f5`\n- Relais: `#ff9aa8`"
       }
     },
     {
       "name": "--code-rule",
       "description": {
         "kind": "markdown",
-        "value": "Lines between rows and panes inside a code well. Decorative only.\n\n- Discothèque: Lights on `#5a3822`, Lights off `#160d07`\n- Devis: Day `#1c3329`, Night `#0b1410`\n- Folio: `#2c3440`\n- Relais: Day `#1d2c4f`, Night `#0c1222`"
+        "value": "Lines between rows and panes inside a code well. Decorative only.\n\n- Discothèque: Lights on `#3a2f27`, Lights off `#2a2420`\n- Devis: Day `#1c3329`, Night `#0b1410`\n- Folio: `#2c3440`\n- Relais: Day `#1d2c4f`, Night `#0c1222`"
       }
     },
     {
@@ -100,24 +100,31 @@
       }
     },
     {
+      "name": "--display-axes",
+      "description": {
+        "kind": "markdown",
+        "value": "The variable axes of the display face, for `font-variation-settings`: Fraunces sharp and upright in Discothèque. Write `font-variation-settings: var(--display-axes, normal)`, after any `font` shorthand, which resets it.\n\n- Discothèque: `'SOFT' 0, 'WONK' 0`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
       "name": "--divider",
       "description": {
         "kind": "markdown",
-        "value": "A whole border value for the line between rows.\n\n- Discothèque: Lights on `var(--border-object) dotted var(--rule)` → `2px dotted #d9c49a`, Lights off `var(--border-object) dotted var(--rule)` → `2px dotted #4a3020`\n- Devis: Day `1px solid var(--rule)` → `1px solid #a9b8ae`, Night `1px solid var(--rule)` → `1px solid #2e4238`\n- Folio: Light `1px solid var(--rule)` → `1px solid #dde1e6`, Dark `1px solid var(--rule)` → `1px solid #2c333c`\n- Relais: Day `1px solid var(--rule)` → `1px solid #c9d1df`, Night `1px solid var(--rule)` → `1px solid #2a3550`"
+        "value": "A whole border value for the line between rows.\n\n- Discothèque: Lights on `1px solid var(--rule)` → `1px solid #d6ccba`, Lights off `1px solid var(--rule)` → `1px solid #3a322b`\n- Devis: Day `1px solid var(--rule)` → `1px solid #a9b8ae`, Night `1px solid var(--rule)` → `1px solid #2e4238`\n- Folio: Light `1px solid var(--rule)` → `1px solid #dde1e6`, Dark `1px solid var(--rule)` → `1px solid #2c333c`\n- Relais: Day `1px solid var(--rule)` → `1px solid #c9d1df`, Night `1px solid var(--rule)` → `1px solid #2a3550`"
       }
     },
     {
       "name": "--duration-drift",
       "description": {
         "kind": "markdown",
-        "value": "Things arriving on their own: presence, live updates, page transitions.\n\n- Discothèque: `600ms`\n- Devis: `420ms`\n- Folio: `400ms`\n- Relais: `460ms`"
+        "value": "Things arriving on their own: presence, live updates, page transitions.\n\n- Discothèque: `480ms`\n- Devis: `420ms`\n- Folio: `400ms`\n- Relais: `460ms`"
       }
     },
     {
       "name": "--duration-glide",
       "description": {
         "kind": "markdown",
-        "value": "Panels and drawers sliding, list items moving.\n\n- Discothèque: `360ms`\n- Devis: `260ms`\n- Folio: `250ms`\n- Relais: `280ms`"
+        "value": "Panels and drawers sliding, list items moving.\n\n- Discothèque: `280ms`\n- Devis: `260ms`\n- Folio: `250ms`\n- Relais: `280ms`"
       }
     },
     {
@@ -131,7 +138,7 @@
       "name": "--duration-pop",
       "description": {
         "kind": "markdown",
-        "value": "Things you caused appearing: ticks, chips, popovers.\n\n- Discothèque: `320ms`\n- Devis: `180ms`\n- Folio: `150ms`\n- Relais: `200ms`"
+        "value": "Things you caused appearing: ticks, chips, popovers.\n\n- Discothèque: `220ms`\n- Devis: `180ms`\n- Folio: `150ms`\n- Relais: `200ms`"
       }
     },
     {
@@ -173,14 +180,14 @@
       "name": "--ease-spring",
       "description": {
         "kind": "markdown",
-        "value": "Snap and pop: a small overshoot. Motion spring: stiffness 400, damping 22.\n\n- Discothèque: `cubic-bezier(0.3, 1.6, 0.5, 1)`\n- Devis: `cubic-bezier(0.2, 1.2, 0.4, 1)`\n- Folio: `cubic-bezier(0.2, 0, 0, 1)`\n- Relais: `cubic-bezier(0.25, 0.9, 0.3, 1)`"
+        "value": "Snap and pop: a small overshoot. Motion spring: stiffness 400, damping 22.\n\n- Discothèque: `cubic-bezier(0.3, 1.2, 0.5, 1)`\n- Devis: `cubic-bezier(0.2, 1.2, 0.4, 1)`\n- Folio: `cubic-bezier(0.2, 0, 0, 1)`\n- Relais: `cubic-bezier(0.25, 0.9, 0.3, 1)`"
       }
     },
     {
       "name": "--field",
       "description": {
         "kind": "markdown",
-        "value": "Inside text inputs and editors only, so typing surfaces read as paper you write on.\n\n- Discothèque: Lights on `#ffffff`, Lights off `#170e08`\n- Devis: Day `#ffffff`, Night `#09110d`\n- Folio: Light `#ffffff`, Dark `#14181d`\n- Relais: Day `#ffffff`, Night `#0a0f1c`"
+        "value": "Inside text inputs and editors only, so typing surfaces read as paper you write on.\n\n- Discothèque: Lights on `#ffffff`, Lights off `#0f0d0b`\n- Devis: Day `#ffffff`, Night `#09110d`\n- Folio: Light `#ffffff`, Dark `#14181d`\n- Relais: Day `#ffffff`, Night `#0a0f1c`"
       }
     },
     {
@@ -208,14 +215,14 @@
       "name": "--focus",
       "description": {
         "kind": "markdown",
-        "value": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is 1.8:1 on Lights-on paper.\n\n- Discothèque: `#e1a730`\n- Devis: `#ffd23f`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#2f5bd3`, Night `#8fb0ff`"
+        "value": "3px focus ring offset 2px, on every interactive element, with --focus-edge filling the gap inside it: mustard alone is too faint on Lights-on paper.\n\n- Discothèque: `#ecb02e`\n- Devis: `#ffd23f`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#2f5bd3`, Night `#8fb0ff`"
       }
     },
     {
       "name": "--focus-edge",
       "description": {
         "kind": "markdown",
-        "value": "The focus ring's inner edge, drawn under the outline with `box-shadow: 0 0 0 2px var(--focus-edge)`. Transparent in Folio.\n\n- Discothèque: `var(--on-mustard)` → `#3b2416`\n- Devis: `var(--on-mustard)` → `#13241d`\n- Folio: Light `var(--paper)` → `#f5f6f8`, Dark `var(--paper)` → `#111418`\n- Relais: Day `var(--paper-raised)` → `#ffffff`, Night `var(--paper-raised)` → `#161e33`"
+        "value": "The focus ring's inner edge, drawn under the outline with `box-shadow: 0 0 0 2px var(--focus-edge)`. Transparent in Folio.\n\n- Discothèque: `var(--on-mustard)` → `#1f1813`\n- Devis: `var(--on-mustard)` → `#13241d`\n- Folio: Light `var(--paper)` → `#f5f6f8`, Dark `var(--paper)` → `#111418`\n- Relais: Day `var(--paper-raised)` → `#ffffff`, Night `var(--paper-raised)` → `#161e33`"
       }
     },
     {
@@ -607,7 +614,7 @@
       "name": "--font-body",
       "description": {
         "kind": "markdown",
-        "value": "Body and UI text.\n\n- Discothèque: `\"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\", system-ui, sa…`\n- Devis: `'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI', system-ui,…`\n- Folio: `'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\", system-ui, s…`\n- Relais: `'Instrument Sans Variable', 'Instrument Sans', 'Segoe UI', system-u…`"
+        "value": "Body and UI text.\n\n- Discothèque: `\"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Segoe UI\", system…`\n- Devis: `'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI', system-ui,…`\n- Folio: `'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\", system-ui, s…`\n- Relais: `'Instrument Sans Variable', 'Instrument Sans', 'Segoe UI', system-u…`"
       }
     },
     {
@@ -628,7 +635,7 @@
       "name": "--font-empty",
       "description": {
         "kind": "markdown",
-        "value": "Empty states.\n\n- Discothèque: `\"Bagel Fat One\", \"Karla\", system-ui, sans-serif`\n- Devis: `'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif`\n- Folio: `'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\", system-ui, s…`\n- Relais: `'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif`"
+        "value": "Empty states.\n\n- Discothèque: `\"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Georgia, serif`\n- Devis: `'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif`\n- Folio: `'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\", system-ui, s…`\n- Relais: `'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif`"
       }
     },
     {
@@ -670,140 +677,147 @@
       "name": "--fs-14",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-14, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `13px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-14, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `13.5px`\n- Devis: `initial`\n- Folio: `13px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-15",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-15, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-15, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `14px`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-16",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-16, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-16, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `15px`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-17",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-17, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-17, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `15px`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-18",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-18, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-18, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `17px`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-dialog",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-dialog, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `18px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-dialog, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `22px`\n- Devis: `initial`\n- Folio: `18px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-empty",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-empty, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-empty, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `28px`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-entry",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-entry, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `26px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-entry, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `clamp(28px, 4cqi, 40px)`\n- Devis: `initial`\n- Folio: `26px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-field",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-field, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-field, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-hero",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-hero, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `28px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-hero, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `clamp(36px, 5vw, 56px)`\n- Devis: `initial`\n- Folio: `28px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-item",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-item, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-item, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `17px`\n- Devis: `initial`\n- Folio: `14px`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--fs-large-button",
+      "description": {
+        "kind": "markdown",
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-large-button, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `17px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-mark",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-mark, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-mark, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `23px`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-num",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-num, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `20px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-num, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `20px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-page",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-page, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `22px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-page, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `clamp(30px, 4vw, 38px)`\n- Devis: `initial`\n- Folio: `22px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-poster",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-poster, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `48px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-poster, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `clamp(72px, 12vw, 144px)`\n- Devis: `initial`\n- Folio: `48px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-section",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-section, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-section, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `20px`\n- Devis: `initial`\n- Folio: `16px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fs-sub",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the size Folio uses where component CSS writes `font-size: var(--fs-sub, …)` with the default size as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
+        "value": "The size a look uses where component CSS writes `font-size: var(--fs-sub, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `18px`\n- Devis: `initial`\n- Folio: `15px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fw-bold",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the weight Folio uses where component CSS writes `font-weight: var(--fw-bold, …)` with the default weight as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `600`\n- Relais: `initial`"
+        "value": "The weight a look uses where component CSS writes `font-weight: var(--fw-bold, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `600`\n- Devis: `initial`\n- Folio: `600`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fw-empty",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the weight Folio uses where component CSS writes `font-weight: var(--fw-empty, …)` with the default weight as the fallback.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `600`\n- Relais: `initial`"
+        "value": "The weight a look uses where component CSS writes `font-weight: var(--fw-empty, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `700`\n- Devis: `initial`\n- Folio: `600`\n- Relais: `initial`"
       }
     },
     {
       "name": "--fw-heavy",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: the weight Folio uses where component CSS writes `font-weight: var(--fw-heavy, …)` with the default weight as the fallback.\n\n- Discothèque: `initial`\n- Devis: `700`\n- Folio: `600`\n- Relais: `700`"
+        "value": "The weight a look uses where component CSS writes `font-weight: var(--fw-heavy, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `700`\n- Devis: `700`\n- Folio: `600`\n- Relais: `700`"
       }
     },
     {
@@ -814,38 +828,94 @@
       }
     },
     {
+      "name": "--h-34",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-34, 34px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `30px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-36",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-36, 36px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `32px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-40",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-40, 40px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `36px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-42",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-42, 42px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `38px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-44",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-44, 44px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `38px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-60",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-60, 60px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `52px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-bar",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-bar, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `8px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--h-nav",
+      "description": {
+        "kind": "markdown",
+        "value": "The height a look uses where component CSS writes `min-height: var(--h-nav, …)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `34px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
       "name": "--ink",
       "description": {
         "kind": "markdown",
-        "value": "Primary text and the 2px outline of every object (cards, dialogs, tables, buttons). 12:1 on paper.\n\n- Discothèque: Lights on `#3b2416`, Lights off `#f7ebd0`\n- Devis: Day `#13241d`, Night `#e6eee9`\n- Folio: Light `#1a2029`, Dark `#e8ebef`\n- Relais: Day `#14213d`, Night `#e6eaf3`"
+        "value": "Primary text, and in Lights on the outline of every object (cards, dialogs, tables, buttons).\n\n- Discothèque: Lights on `#1f1813`, Lights off `#f5efe4`\n- Devis: Day `#13241d`, Night `#e6eee9`\n- Folio: Light `#1a2029`, Dark `#e8ebef`\n- Relais: Day `#14213d`, Night `#e6eaf3`"
       }
     },
     {
       "name": "--ink-line",
       "description": {
         "kind": "markdown",
-        "value": "The 1.5px edge of text inputs, search boxes and editors; ink on hover and focus. Objects keep ink. ≥3:1 on field, paper and paper-sunk in both themes.\n\n- Discothèque: Lights on `#8a7763`, Lights off `#8a7558`\n- Devis: Day `#5f7268`, Night `#7a8f84`\n- Folio: Light `#7d8794`, Dark `#6e7987`\n- Relais: Day `#66728c`, Night `#7d89a3`"
+        "value": "The 1px edge of text inputs, search boxes and editors; ink on hover and focus. ≥3:1 on field, paper and paper-sunk in both themes.\n\n- Discothèque: Lights on `#7f7263`, Lights off `#85786a`\n- Devis: Day `#5f7268`, Night `#7a8f84`\n- Folio: Light `#7d8794`, Dark `#6e7987`\n- Relais: Day `#66728c`, Night `#7d89a3`"
       }
     },
     {
       "name": "--ink-muted",
       "description": {
         "kind": "markdown",
-        "value": "Secondary text, metadata, labels. ≥6:1 on paper and paper-raised in both themes.\n\n- Discothèque: Lights on `#6b4f36`, Lights off `#c9b28a`\n- Devis: Day `#43564d`, Night `#a6b5ad`\n- Folio: Light `#4f5a68`, Dark `#aab3bf`\n- Relais: Day `#4a5672`, Night `#a9b3c9`"
+        "value": "Secondary text, metadata, labels.\n\n- Discothèque: Lights on `#574b40`, Lights off `#c2b6a5`\n- Devis: Day `#43564d`, Night `#a6b5ad`\n- Folio: Light `#4f5a68`, Dark `#aab3bf`\n- Relais: Day `#4a5672`, Night `#a9b3c9`"
       }
     },
     {
       "name": "--ink-subtle",
       "description": {
         "kind": "markdown",
-        "value": "Placeholders, drag grips, disabled text. Still ≥5:1; never for the only copy of an instruction.\n\n- Discothèque: Lights on `#7a5d42`, Lights off `#a8906c`\n- Devis: Day `#53655c`, Night `#91a299`\n- Folio: Light `#5e6978`, Dark `#939daa`\n- Relais: Day `#56627d`, Night `#959fb7`"
+        "value": "Placeholders, drag grips, disabled text; never for the only copy of an instruction.\n\n- Discothèque: Lights on `#6a5d50`, Lights off `#a09382`\n- Devis: Day `#53655c`, Night `#91a299`\n- Folio: Light `#5e6978`, Dark `#939daa`\n- Relais: Day `#56627d`, Night `#959fb7`"
       }
     },
     {
       "name": "--inverse",
       "description": {
         "kind": "markdown",
-        "value": "Toasts, tooltips and the offline banner: the one dark-on-light (or light-on-dark) object. Discothèque role: chocolate.\n\n- Discothèque: Lights on `var(--chocolate)` → `#3b2416`, Lights off `var(--chocolate)` → `#0e0805`\n- Devis: Day `var(--chocolate)` → `#13241d`, Night `var(--chocolate)` → `#060b08`\n- Folio: Light `var(--folio-inverse)` → `#1a2029`, Dark `var(--folio-inverse)` → `#e8ebef`\n- Relais: Day `var(--chocolate)` → `#14213d`, Night `var(--chocolate)` → `#060a14`"
+        "value": "Toasts, tooltips and the offline banner: the one dark-on-light (or light-on-dark) object. Discothèque role: chocolate.\n\n- Discothèque: Lights on `var(--chocolate)` → `#1c1512`, Lights off `var(--chocolate)` → `#0b0908`\n- Devis: Day `var(--chocolate)` → `#13241d`, Night `var(--chocolate)` → `#060b08`\n- Folio: Light `var(--folio-inverse)` → `#1a2029`, Dark `var(--folio-inverse)` → `#e8ebef`\n- Relais: Day `var(--chocolate)` → `#14213d`, Night `var(--chocolate)` → `#060a14`"
       }
     },
     {
@@ -859,7 +929,7 @@
       "name": "--label-color",
       "description": {
         "kind": "markdown",
-        "value": "Colour of labels.\n\n- Discothèque: Lights on `var(--ink-muted)` → `#6b4f36`, Lights off `var(--ink-muted)` → `#c9b28a`\n- Devis: Day `var(--ink-muted)` → `#43564d`, Night `var(--ink-muted)` → `#a6b5ad`\n- Folio: Light `var(--ink)` → `#1a2029`, Dark `var(--ink)` → `#e8ebef`\n- Relais: Day `var(--ink-muted)` → `#4a5672`, Night `var(--ink-muted)` → `#a9b3c9`"
+        "value": "Colour of labels.\n\n- Discothèque: Lights on `var(--ink-muted)` → `#574b40`, Lights off `var(--ink-muted)` → `#c2b6a5`\n- Devis: Day `var(--ink-muted)` → `#43564d`, Night `var(--ink-muted)` → `#a6b5ad`\n- Folio: Light `var(--ink)` → `#1a2029`, Dark `var(--ink)` → `#e8ebef`\n- Relais: Day `var(--ink-muted)` → `#4a5672`, Night `var(--ink-muted)` → `#a9b3c9`"
       }
     },
     {
@@ -873,14 +943,14 @@
       "name": "--label-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing of eyebrows and section labels.\n\n- Discothèque: `0.12em`\n- Devis: `0.08em`\n- Folio: `0`\n- Relais: `0.08em`"
+        "value": "Letter spacing of eyebrows and section labels.\n\n- Discothèque: `0.05em`\n- Devis: `0.08em`\n- Folio: `0`\n- Relais: `0.08em`"
       }
     },
     {
       "name": "--label-weight",
       "description": {
         "kind": "markdown",
-        "value": "Weight of eyebrows and section labels.\n\n- Discothèque: `700`\n- Devis: `600`\n- Folio: `500`\n- Relais: `500`"
+        "value": "Weight of eyebrows and section labels.\n\n- Discothèque: `600`\n- Devis: `600`\n- Folio: `500`\n- Relais: `500`"
       }
     },
     {
@@ -894,189 +964,196 @@
       "name": "--link",
       "description": {
         "kind": "markdown",
-        "value": "Links in text.\n\n- Discothèque: Lights on `var(--rust)` → `#a8401a`, Lights off `var(--rust)` → `#f0a27a`\n- Devis: Day `var(--action)` → `#0f5132`, Night `var(--action)` → `#74d1a0`\n- Folio: Light `var(--folio-accent-text)` → `#1c56b3`, Dark `var(--folio-accent-text)` → `#8db4f5`\n- Relais: Day `var(--action)` → `#1d3a8a`, Night `var(--action)` → `#8fb0ff`"
+        "value": "Links in text.\n\n- Discothèque: Lights on `var(--action)` → `#b4380f`, Lights off `var(--action)` → `#f07a45`\n- Devis: Day `var(--action)` → `#0f5132`, Night `var(--action)` → `#74d1a0`\n- Folio: Light `var(--folio-accent-text)` → `#1c56b3`, Dark `var(--folio-accent-text)` → `#8db4f5`\n- Relais: Day `var(--action)` → `#1d3a8a`, Night `var(--action)` → `#8fb0ff`"
       }
     },
     {
       "name": "--mark",
       "description": {
         "kind": "markdown",
-        "value": "Highlighted text: mark in rich text, search hits. Pair with --on-mark.\n\n- Discothèque: `var(--mustard)` → `#e1a730`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--mustard)` → `#e8f0fc`, Dark `var(--mustard)` → `#17253b`\n- Relais: Day `var(--teal-soft)` → `#dde6fa`, Night `var(--teal-soft)` → `#14254a`"
+        "value": "Highlighted text: mark in rich text, search hits. Pair with --on-mark.\n\n- Discothèque: `var(--mustard)` → `#ecb02e`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--mustard)` → `#e8f0fc`, Dark `var(--mustard)` → `#17253b`\n- Relais: Day `var(--teal-soft)` → `#dde6fa`, Night `var(--teal-soft)` → `#14254a`"
       }
     },
     {
       "name": "--mustard",
       "description": {
         "kind": "markdown",
-        "value": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with ink text (6.7:1). A big 'needs you' panel takes panel-highlight.\n\n- Discothèque: `#e1a730`\n- Devis: `#ffd23f`\n- Folio: Light `#e8f0fc`, Dark `#17253b`\n- Relais: Day `#c8102e`, Night `#ff6b7d`"
+        "value": "The signature fill, for small things: the selected item, counts, review state, highlights. Always with on-mustard text. A big 'needs you' panel takes panel-highlight.\n\n- Discothèque: `#ecb02e`\n- Devis: `#ffd23f`\n- Folio: Light `#e8f0fc`, Dark `#17253b`\n- Relais: Day `#c8102e`, Night `#ff6b7d`"
       }
     },
     {
       "name": "--mustard-soft",
       "description": {
         "kind": "markdown",
-        "value": "Inserted text in diffs, freshly added rows, warning suggestions.\n\n- Discothèque: Lights on `#fff1c7`, Lights off `#3a2a0c`\n- Devis: Day `#fff3b8`, Night `#3a3010`\n- Folio: Light `#fff4db`, Dark `#33270d`\n- Relais: Day `#fbe3e6`, Night `#3a1520`"
+        "value": "Inserted text in diffs, freshly added rows, warning suggestions.\n\n- Discothèque: Lights on `#fbeec9`, Lights off `#362808`\n- Devis: Day `#fff3b8`, Night `#3a3010`\n- Folio: Light `#fff4db`, Dark `#33270d`\n- Relais: Day `#fbe3e6`, Night `#3a1520`"
       }
     },
     {
       "name": "--on-action",
       "description": {
         "kind": "markdown",
-        "value": "Text on action: 5.2:1 light, 6.4:1 dark.\n\n- Discothèque: Lights on `#ffffff`, Lights off `#1c110a`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
+        "value": "Text on action and success.\n\n- Discothèque: Lights on `#ffffff`, Lights off `#1a0f09`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
       }
     },
     {
       "name": "--on-avocado",
       "description": {
         "kind": "markdown",
-        "value": "Large text on avocado: ink in Lights on (3.8:1), Lights-off paper in Lights off (7.7:1), where cream ink would be 2.0:1.\n\n- Discothèque: Lights on `#3b2416`, Lights off `#1c110a`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
+        "value": "Large text on avocado: ink in Lights on, Lights-off paper in Lights off.\n\n- Discothèque: Lights on `#1f1813`, Lights off `#14110f`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
       }
     },
     {
       "name": "--on-chocolate",
       "description": {
         "kind": "markdown",
-        "value": "Text on chocolate and chocolate-soft (12:1).\n\n- Discothèque: `#f7ebd0`\n- Devis: Day `#eef2ee`, Night `#e6eee9`\n- Folio: Light `#1a2029`, Dark `#e8ebef`\n- Relais: Day `#eef1f6`, Night `#e6eaf3`"
+        "value": "Text on chocolate and chocolate-soft.\n\n- Discothèque: Lights on `#f8f2e6`, Lights off `#f5efe4`\n- Devis: Day `#eef2ee`, Night `#e6eee9`\n- Folio: Light `#1a2029`, Dark `#e8ebef`\n- Relais: Day `#eef1f6`, Night `#e6eaf3`"
       }
     },
     {
       "name": "--on-chocolate-accent",
       "description": {
         "kind": "markdown",
-        "value": "An accent on the top bar and sidebar.\n\n- Discothèque: `var(--mustard)` → `#e1a730`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--folio-accent-text)` → `#1c56b3`, Dark `var(--folio-accent-text)` → `#8db4f5`\n- Relais: `var(--code-keyword)` → `#ff9aa8`"
+        "value": "An accent on the top bar and sidebar.\n\n- Discothèque: `var(--mustard)` → `#ecb02e`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--folio-accent-text)` → `#1c56b3`, Dark `var(--folio-accent-text)` → `#8db4f5`\n- Relais: `var(--code-keyword)` → `#ff9aa8`"
       }
     },
     {
       "name": "--on-chocolate-muted",
       "description": {
         "kind": "markdown",
-        "value": "Secondary text in the top bar and sidebar.\n\n- Discothèque: Lights on `#e9d6b0`, Lights off `#c9b28a`\n- Devis: Day `#b9c8bf`, Night `#a6b5ad`\n- Folio: Light `#4f5a68`, Dark `#aab3bf`\n- Relais: Day `#b6c0d6`, Night `#a9b3c9`"
+        "value": "Secondary text in the top bar and sidebar.\n\n- Discothèque: Lights on `#cbbda8`, Lights off `#b9ad9c`\n- Devis: Day `#b9c8bf`, Night `#a6b5ad`\n- Folio: Light `#4f5a68`, Dark `#aab3bf`\n- Relais: Day `#b6c0d6`, Night `#a9b3c9`"
       }
     },
     {
       "name": "--on-code",
       "description": {
         "kind": "markdown",
-        "value": "Code and plain text in a code well.\n\n- Discothèque: `#f7ebd0`\n- Devis: Day `#eef2ee`, Night `#e6eee9`\n- Folio: `#e8ebef`\n- Relais: Day `#eef1f6`, Night `#e6eaf3`"
+        "value": "Code and plain text in a code well.\n\n- Discothèque: Lights on `#f8f2e6`, Lights off `#f5efe4`\n- Devis: Day `#eef2ee`, Night `#e6eee9`\n- Folio: `#e8ebef`\n- Relais: Day `#eef1f6`, Night `#e6eaf3`"
       }
     },
     {
       "name": "--on-code-muted",
       "description": {
         "kind": "markdown",
-        "value": "Comments, punctuation, line numbers and labels in a code well.\n\n- Discothèque: Lights on `#e9d6b0`, Lights off `#c9b28a`\n- Devis: Day `#b9c8bf`, Night `#a6b5ad`\n- Folio: `#9aa4b2`\n- Relais: Day `#b6c0d6`, Night `#a9b3c9`"
+        "value": "Comments, punctuation, line numbers and labels in a code well.\n\n- Discothèque: Lights on `#cbbda8`, Lights off `#b9ad9c`\n- Devis: Day `#b9c8bf`, Night `#a6b5ad`\n- Folio: `#9aa4b2`\n- Relais: Day `#b6c0d6`, Night `#a9b3c9`"
       }
     },
     {
       "name": "--on-inverse",
       "description": {
         "kind": "markdown",
-        "value": "Text on inverse (≥13:1).\n\n- Discothèque: `var(--on-chocolate)` → `#f7ebd0`\n- Devis: Day `var(--on-chocolate)` → `#eef2ee`, Night `var(--on-chocolate)` → `#e6eee9`\n- Folio: Light `var(--folio-on-inverse)` → `#f5f6f8`, Dark `var(--folio-on-inverse)` → `#111418`\n- Relais: Day `var(--on-chocolate)` → `#eef1f6`, Night `var(--on-chocolate)` → `#e6eaf3`"
+        "value": "Text on inverse (≥13:1).\n\n- Discothèque: Lights on `var(--on-chocolate)` → `#f8f2e6`, Lights off `var(--on-chocolate)` → `#f5efe4`\n- Devis: Day `var(--on-chocolate)` → `#eef2ee`, Night `var(--on-chocolate)` → `#e6eee9`\n- Folio: Light `var(--folio-on-inverse)` → `#f5f6f8`, Dark `var(--folio-on-inverse)` → `#111418`\n- Relais: Day `var(--on-chocolate)` → `#eef1f6`, Night `var(--on-chocolate)` → `#e6eaf3`"
       }
     },
     {
       "name": "--on-inverse-accent",
       "description": {
         "kind": "markdown",
-        "value": "The action word in a toast (Undo, View): ≥5:1 on inverse in both themes.\n\n- Discothèque: `var(--mustard)` → `#e1a730`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--folio-on-inverse-accent)` → `#8db4f5`, Dark `var(--folio-on-inverse-accent)` → `#1c56b3`\n- Relais: `var(--code-keyword)` → `#ff9aa8`"
+        "value": "The action word in a toast (Undo, View): ≥5:1 on inverse in both themes.\n\n- Discothèque: `var(--mustard)` → `#ecb02e`\n- Devis: `var(--mustard)` → `#ffd23f`\n- Folio: Light `var(--folio-on-inverse-accent)` → `#8db4f5`, Dark `var(--folio-on-inverse-accent)` → `#1c56b3`\n- Relais: `var(--code-keyword)` → `#ff9aa8`"
       }
     },
     {
       "name": "--on-mark",
       "description": {
         "kind": "markdown",
-        "value": "Text on --mark.\n\n- Discothèque: `var(--on-mustard)` → `#3b2416`\n- Devis: `var(--on-mustard)` → `#13241d`\n- Folio: Light `var(--on-mustard)` → `#1c56b3`, Dark `var(--on-mustard)` → `#8db4f5`\n- Relais: Day `var(--ink)` → `#14213d`, Night `var(--ink)` → `#e6eaf3`"
+        "value": "Text on --mark.\n\n- Discothèque: `var(--on-mustard)` → `#1f1813`\n- Devis: `var(--on-mustard)` → `#13241d`\n- Folio: Light `var(--on-mustard)` → `#1c56b3`, Dark `var(--on-mustard)` → `#8db4f5`\n- Relais: Day `var(--ink)` → `#14213d`, Night `var(--ink)` → `#e6eaf3`"
       }
     },
     {
       "name": "--on-mustard",
       "description": {
         "kind": "markdown",
-        "value": "Text on mustard in both themes (6.7:1).\n\n- Discothèque: `#3b2416`\n- Devis: `#13241d`\n- Folio: Light `#1c56b3`, Dark `#8db4f5`\n- Relais: Day `#ffffff`, Night `#0e1424`"
+        "value": "Text on mustard in both themes.\n\n- Discothèque: `#1f1813`\n- Devis: `#13241d`\n- Folio: Light `#1c56b3`, Dark `#8db4f5`\n- Relais: Day `#ffffff`, Night `#0e1424`"
       }
     },
     {
       "name": "--on-panel-highlight",
       "description": {
         "kind": "markdown",
-        "value": "Text on panel-highlight: on-mustard in Lights on (6.7:1), ink in Lights off.\n\n- Discothèque: Lights on `#3b2416`, Lights off `#f7ebd0`\n- Devis: Day `#13241d`, Night `#e6eee9`\n- Folio: Light `#1c56b3`, Dark `#8db4f5`\n- Relais: Day `#14213d`, Night `#e6eaf3`"
+        "value": "Text on panel-highlight: on-mustard in Lights on, ink in Lights off.\n\n- Discothèque: Lights on `#1f1813`, Lights off `#f5efe4`\n- Devis: Day `#13241d`, Night `#e6eee9`\n- Folio: Light `#1c56b3`, Dark `#8db4f5`\n- Relais: Day `#14213d`, Night `#e6eaf3`"
       }
     },
     {
       "name": "--on-plum",
       "description": {
         "kind": "markdown",
-        "value": "Text on plum and teal fills (presence tabs, type squares).\n\n- Discothèque: Lights on `#ffffff`, Lights off `#1c110a`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
+        "value": "Text on plum and teal fills (presence tabs, type squares).\n\n- Discothèque: Lights on `#ffffff`, Lights off `#14110f`\n- Devis: Day `#ffffff`, Night `#0b1410`\n- Folio: Light `#ffffff`, Dark `#0d1014`\n- Relais: Day `#ffffff`, Night `#0e1424`"
       }
     },
     {
       "name": "--orange",
       "description": {
         "kind": "markdown",
-        "value": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons (3.7:1).\n\n- Discothèque: Lights on `#d9622b`, Lights off `#e57a47`\n- Devis: Day `#8a6d24`, Night `#d9b865`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#9e0c24`, Night `#ff9aa8`"
+        "value": "Decorative fills and display italics ≥28px, stripes, cursors. NOT for small text or white-on-orange buttons.\n\n- Discothèque: Lights on `#dc5a24`, Lights off `#ee7440`\n- Devis: Day `#8a6d24`, Night `#d9b865`\n- Folio: Light `#1f5fc4`, Dark `#6ea0f2`\n- Relais: Day `#9e0c24`, Night `#ff9aa8`"
       }
     },
     {
       "name": "--outline",
       "description": {
         "kind": "markdown",
-        "value": "The edge of objects: cards, tables, panels.\n\n- Discothèque: Lights on `var(--ink)` → `#3b2416`, Lights off `var(--ink)` → `#f7ebd0`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-border)` → `#dde1e6`, Dark `var(--folio-border)` → `#2c333c`\n- Relais: Day `var(--rule)` → `#c9d1df`, Night `var(--rule)` → `#2a3550`"
+        "value": "The edge of objects: cards, tables, panels.\n\n- Discothèque: Lights on `var(--ink)` → `#1f1813`, Lights off `var(--ink-line)` → `#85786a`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-border)` → `#dde1e6`, Dark `var(--folio-border)` → `#2c333c`\n- Relais: Day `var(--rule)` → `#c9d1df`, Night `var(--rule)` → `#2a3550`"
       }
     },
     {
       "name": "--outline-control",
       "description": {
         "kind": "markdown",
-        "value": "The edge of controls: buttons, switches, checkboxes.\n\n- Discothèque: Lights on `var(--ink)` → `#3b2416`, Lights off `var(--ink)` → `#f7ebd0`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-border-strong)` → `#7d8794`, Dark `var(--folio-border-strong)` → `#6e7987`\n- Relais: Day `var(--ink-line)` → `#66728c`, Night `var(--ink-line)` → `#7d89a3`"
+        "value": "The edge of controls: buttons, switches, checkboxes.\n\n- Discothèque: Lights on `var(--ink)` → `#1f1813`, Lights off `var(--ink-line)` → `#85786a`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-border-strong)` → `#7d8794`, Dark `var(--folio-border-strong)` → `#6e7987`\n- Relais: Day `var(--ink-line)` → `#66728c`, Night `var(--ink-line)` → `#7d89a3`"
       }
     },
     {
       "name": "--outline-field",
       "description": {
         "kind": "markdown",
-        "value": "The edge of a text input at rest.\n\n- Discothèque: Lights on `var(--ink-line)` → `#8a7763`, Lights off `var(--ink-line)` → `#8a7558`\n- Devis: Day `var(--ink-line)` → `#5f7268`, Night `var(--ink-line)` → `#7a8f84`\n- Folio: Light `var(--ink-line)` → `#7d8794`, Dark `var(--ink-line)` → `#6e7987`\n- Relais: Day `var(--ink-line)` → `#66728c`, Night `var(--ink-line)` → `#7d89a3`"
+        "value": "The edge of a text input at rest.\n\n- Discothèque: Lights on `var(--ink-line)` → `#7f7263`, Lights off `var(--ink-line)` → `#85786a`\n- Devis: Day `var(--ink-line)` → `#5f7268`, Night `var(--ink-line)` → `#7a8f84`\n- Folio: Light `var(--ink-line)` → `#7d8794`, Dark `var(--ink-line)` → `#6e7987`\n- Relais: Day `var(--ink-line)` → `#66728c`, Night `var(--ink-line)` → `#7d89a3`"
       }
     },
     {
       "name": "--outline-field-active",
       "description": {
         "kind": "markdown",
-        "value": "The edge of a text input, hovered or focused.\n\n- Discothèque: Lights on `var(--ink)` → `#3b2416`, Lights off `var(--ink)` → `#f7ebd0`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-accent)` → `#1f5fc4`, Dark `var(--folio-accent)` → `#6ea0f2`\n- Relais: Day `var(--action)` → `#1d3a8a`, Night `var(--action)` → `#8fb0ff`"
+        "value": "The edge of a text input, hovered or focused.\n\n- Discothèque: Lights on `var(--ink)` → `#1f1813`, Lights off `var(--ink)` → `#f5efe4`\n- Devis: Day `var(--ink)` → `#13241d`, Night `var(--ink)` → `#e6eee9`\n- Folio: Light `var(--folio-accent)` → `#1f5fc4`, Dark `var(--folio-accent)` → `#6ea0f2`\n- Relais: Day `var(--action)` → `#1d3a8a`, Night `var(--action)` → `#8fb0ff`"
+      }
+    },
+    {
+      "name": "--p-field",
+      "description": {
+        "kind": "markdown",
+        "value": "The space above and below the text of a field. Write `padding-block: var(--p-field, 9px)`.\n\n- Discothèque: `5px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
       }
     },
     {
       "name": "--panel-highlight",
       "description": {
         "kind": "markdown",
-        "value": "A big panel that calls for you ('needs you', getting started): mustard in Lights on, mustard-soft in Lights off, where a wall of mustard glares. Pair with on-panel-highlight and shadow-panel-highlight. Selections, counts and small highlights stay mustard.\n\n- Discothèque: Lights on `#e1a730`, Lights off `#3a2a0c`\n- Devis: Day `#ffd23f`, Night `#3a3010`\n- Folio: Light `#e8f0fc`, Dark `#17253b`\n- Relais: Day `#fbe3e6`, Night `#3a1520`"
+        "value": "A big panel that calls for you ('needs you', getting started): mustard in Lights on, mustard-soft in Lights off, where a wall of mustard glares. Pair with on-panel-highlight and shadow-panel-highlight. Selections, counts and small highlights stay mustard.\n\n- Discothèque: Lights on `#ecb02e`, Lights off `#362808`\n- Devis: Day `#ffd23f`, Night `#3a3010`\n- Folio: Light `#e8f0fc`, Dark `#17253b`\n- Relais: Day `#fbe3e6`, Night `#3a1520`"
       }
     },
     {
       "name": "--paper",
       "description": {
         "kind": "markdown",
-        "value": "Page ground behind everything. The Studio never sits on white.\n\n- Discothèque: Lights on `#f7ebd0`, Lights off `#1c110a`\n- Devis: Day `#eef2ee`, Night `#0d1612`\n- Folio: Light `#f5f6f8`, Dark `#111418`\n- Relais: Day `#eef1f6`, Night `#0e1424`"
+        "value": "Page ground behind everything. The Studio never sits on white.\n\n- Discothèque: Lights on `#f5f1e8`, Lights off `#14110f`\n- Devis: Day `#eef2ee`, Night `#0d1612`\n- Folio: Light `#f5f6f8`, Dark `#111418`\n- Relais: Day `#eef1f6`, Night `#0e1424`"
       }
     },
     {
       "name": "--paper-raised",
       "description": {
         "kind": "markdown",
-        "value": "Cards, tiles, inputs' surroundings, dialogs: anything that is an object on the page.\n\n- Discothèque: Lights on `#fffaf0`, Lights off `#2a1a10`\n- Devis: Day `#ffffff`, Night `#14201a`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#ffffff`, Night `#161e33`"
+        "value": "Cards, tiles, inputs' surroundings, dialogs: anything that is an object on the page.\n\n- Discothèque: Lights on `#fffdf8`, Lights off `#1f1a17`\n- Devis: Day `#ffffff`, Night `#14201a`\n- Folio: Light `#ffffff`, Dark `#191d23`\n- Relais: Day `#ffffff`, Night `#161e33`"
       }
     },
     {
       "name": "--paper-sunk",
       "description": {
         "kind": "markdown",
-        "value": "Board columns, progress tracks, wells, skeleton base.\n\n- Discothèque: Lights on `#efdfbc`, Lights off `#24170e`\n- Devis: Day `#dfe6e0`, Night `#09110d`\n- Folio: Light `#edeff2`, Dark `#0d1014`\n- Relais: Day `#e2e7f0`, Night `#0a0f1c`"
+        "value": "Board columns, progress tracks, wells, skeleton base.\n\n- Discothèque: Lights on `#e9e3d5`, Lights off `#1a1613`\n- Devis: Day `#dfe6e0`, Night `#09110d`\n- Folio: Light `#edeff2`, Dark `#0d1014`\n- Relais: Day `#e2e7f0`, Night `#0a0f1c`"
       }
     },
     {
       "name": "--paper-tint",
       "description": {
         "kind": "markdown",
-        "value": "Hover on rows and tiles; empty translation cells; dashed drop zones.\n\n- Discothèque: Lights on `#fbefd6`, Lights off `#33200f`\n- Devis: Day `#f5f8f5`, Night `#1a2a22`\n- Folio: Light `#f0f3f7`, Dark `#222830`\n- Relais: Day `#f7f8fb`, Night `#1b2540`"
+        "value": "Hover on rows and tiles; empty translation cells; dashed drop zones.\n\n- Discothèque: Lights on `#f1ebde`, Lights off `#2a2420`\n- Devis: Day `#f5f8f5`, Night `#1a2a22`\n- Folio: Light `#f0f3f7`, Dark `#222830`\n- Relais: Day `#f7f8fb`, Night `#1b2540`"
       }
     },
     {
@@ -1097,14 +1174,14 @@
       "name": "--press",
       "description": {
         "kind": "markdown",
-        "value": "How far a primary button travels into its shadow when pressed.\n\n- Discothèque: `3px`\n- Devis: `0px`\n- Folio: `0px`\n- Relais: `0px`"
+        "value": "How far a primary button travels into its shadow when pressed.\n\n- Discothèque: `2px`\n- Devis: `0px`\n- Folio: `0px`\n- Relais: `0px`"
       }
     },
     {
       "name": "--prose-h1",
       "description": {
         "kind": "markdown",
-        "value": "The h1 of rich text (prose.css): a type role, or a font shorthand where no role fits.\n\n- Discothèque: `var(--text-title)` → `800 34px/1.05 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `var(--text-title)` → `700 32px/1.05 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `var(--text-page-title)` → `600 22px/1.3 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `var(--text-title)` → `600 28px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "The h1 of rich text (prose.css): a type role, or a font shorthand where no role fits.\n\n- Discothèque: `var(--text-title)` → `700 26px/1.15 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `var(--text-title)` → `700 32px/1.05 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `var(--text-page-title)` → `600 22px/1.3 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `var(--text-title)` → `600 28px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
@@ -1118,91 +1195,119 @@
       "name": "--prose-h2",
       "description": {
         "kind": "markdown",
-        "value": "The h2 of rich text (prose.css).\n\n- Discothèque: `var(--text-section)` → `700 24px/1.15 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `var(--text-section)` → `700 24px/1.15 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 18px/1.35 var(--font-body)` → `600 18px/1.35 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `var(--text-item)` → `600 21px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "The h2 of rich text (prose.css).\n\n- Discothèque: `600 22px/1.25 var(--font-display)` → `600 22px/1.25 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `var(--text-section)` → `700 24px/1.15 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 18px/1.35 var(--font-body)` → `600 18px/1.35 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `var(--text-item)` → `600 21px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
       "name": "--prose-h2-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing of --prose-h2.\n\n- Discothèque: `var(--text-section-tracking)` → `0`\n- Devis: `var(--text-section-tracking)` → `0`\n- Folio: `0`\n- Relais: `var(--text-item-tracking)` → `0`"
+        "value": "Letter spacing of --prose-h2.\n\n- Discothèque: `0`\n- Devis: `var(--text-section-tracking)` → `0`\n- Folio: `0`\n- Relais: `var(--text-item-tracking)` → `0`"
       }
     },
     {
       "name": "--prose-h3",
       "description": {
         "kind": "markdown",
-        "value": "The h3 of rich text (prose.css), and the h1 of compact rich text.\n\n- Discothèque: `var(--text-item)` → `700 20px/1.2 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Ge…`\n- Devis: `var(--text-item)` → `700 20px/1.2 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `var(--text-section)` → `600 18px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "The h3 of rich text (prose.css), and the h1 of compact rich text.\n\n- Discothèque: `600 19px/1.3 var(--font-display)` → `600 19px/1.3 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Ge…`\n- Devis: `var(--text-item)` → `700 20px/1.2 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `var(--text-section)` → `600 18px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
       "name": "--prose-h3-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing of --prose-h3.\n\n- Discothèque: `var(--text-item-tracking)` → `0`\n- Devis: `var(--text-item-tracking)` → `0`\n- Folio: `0`\n- Relais: `var(--text-section-tracking)` → `0`"
+        "value": "Letter spacing of --prose-h3.\n\n- Discothèque: `0`\n- Devis: `var(--text-item-tracking)` → `0`\n- Folio: `0`\n- Relais: `var(--text-section-tracking)` → `0`"
       }
     },
     {
       "name": "--r-10",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: Folio's corner where component CSS writes `border-radius: var(--r-10, 10px)`.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `6px`\n- Relais: `initial`"
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-10, 10px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `4px`\n- Devis: `initial`\n- Folio: `6px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--r-12",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: Folio's corner where component CSS writes `border-radius: var(--r-12, 12px)`.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `6px`\n- Relais: `initial`"
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-12, 12px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `4px`\n- Devis: `initial`\n- Folio: `6px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--r-16",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: Folio's corner where component CSS writes `border-radius: var(--r-16, 16px)`.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `8px`\n- Relais: `initial`"
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-16, 16px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `6px`\n- Devis: `initial`\n- Folio: `8px`\n- Relais: `initial`"
       }
     },
     {
       "name": "--r-22",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: Folio's corner where component CSS writes `border-radius: var(--r-22, 22px)`.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `8px`\n- Relais: `initial`"
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-22, 22px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `6px`\n- Devis: `initial`\n- Folio: `8px`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--r-5",
+      "description": {
+        "kind": "markdown",
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-5, 5px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `3px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--r-6",
+      "description": {
+        "kind": "markdown",
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-6, 6px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `3px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--r-8",
+      "description": {
+        "kind": "markdown",
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-8, 8px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `3px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
       }
     },
     {
       "name": "--r-9",
       "description": {
         "kind": "markdown",
-        "value": "Folio only: Folio's corner where component CSS writes `border-radius: var(--r-9, 9px)`.\n\n- Discothèque: `initial`\n- Devis: `initial`\n- Folio: `4px`\n- Relais: `initial`"
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-9, 9px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `3px`\n- Devis: `initial`\n- Folio: `4px`\n- Relais: `initial`"
+      }
+    },
+    {
+      "name": "--r-pill",
+      "description": {
+        "kind": "markdown",
+        "value": "The corner a look uses where component CSS writes `border-radius: var(--r-pill, 999px)`. A look that doesn't set it gets the fallback.\n\n- Discothèque: `4px`\n- Devis: `initial`\n- Folio: `initial`\n- Relais: `initial`"
       }
     },
     {
       "name": "--radius-badge",
       "description": {
         "kind": "markdown",
-        "value": "Corner of badges and pills.\n\n- Discothèque: `var(--radius-pill)` → `999px`\n- Devis: `2px`\n- Folio: `4px`\n- Relais: `999px`"
+        "value": "Corner of badges and pills.\n\n- Discothèque: `3px`\n- Devis: `2px`\n- Folio: `4px`\n- Relais: `999px`"
       }
     },
     {
       "name": "--radius-button",
       "description": {
         "kind": "markdown",
-        "value": "Corner of buttons.\n\n- Discothèque: `var(--radius-pill)` → `999px`\n- Devis: `4px`\n- Folio: `6px`\n- Relais: `999px`"
+        "value": "Corner of buttons.\n\n- Discothèque: `4px`\n- Devis: `4px`\n- Folio: `6px`\n- Relais: `999px`"
       }
     },
     {
       "name": "--radius-l",
       "description": {
         "kind": "markdown",
-        "value": "Cards, tiles, panels.\n\n- Discothèque: `22px`\n- Devis: `6px`\n- Folio: `8px`\n- Relais: `12px`"
+        "value": "Cards, tiles, panels.\n\n- Discothèque: `6px`\n- Devis: `6px`\n- Folio: `8px`\n- Relais: `12px`"
       }
     },
     {
       "name": "--radius-m",
       "description": {
         "kind": "markdown",
-        "value": "Inputs, list containers, sub-field rows.\n\n- Discothèque: `14px`\n- Devis: `4px`\n- Folio: `6px`\n- Relais: `10px`"
+        "value": "Inputs, list containers, sub-field rows.\n\n- Discothèque: `4px`\n- Devis: `4px`\n- Folio: `6px`\n- Relais: `10px`"
       }
     },
     {
@@ -1216,14 +1321,14 @@
       "name": "--radius-s",
       "description": {
         "kind": "markdown",
-        "value": "Kbd boxes, link chips, thumbnails in rows.\n\n- Discothèque: `8px`\n- Devis: `2px`\n- Folio: `4px`\n- Relais: `4px`"
+        "value": "Kbd boxes, link chips, thumbnails in rows.\n\n- Discothèque: `3px`\n- Devis: `2px`\n- Folio: `4px`\n- Relais: `4px`"
       }
     },
     {
       "name": "--radius-xl",
       "description": {
         "kind": "markdown",
-        "value": "Dialogs and the command palette.\n\n- Discothèque: `26px`\n- Devis: `8px`\n- Folio: `12px`\n- Relais: `16px`"
+        "value": "Dialogs and the command palette.\n\n- Discothèque: `6px`\n- Devis: `8px`\n- Folio: `12px`\n- Relais: `16px`"
       }
     },
     {
@@ -1265,70 +1370,70 @@
       "name": "--rule",
       "description": {
         "kind": "markdown",
-        "value": "Dotted dividers between rows and fields (2px dotted). Decorative only.\n\n- Discothèque: Lights on `#d9c49a`, Lights off `#4a3020`\n- Devis: Day `#a9b8ae`, Night `#2e4238`\n- Folio: Light `#dde1e6`, Dark `#2c333c`\n- Relais: Day `#c9d1df`, Night `#2a3550`"
+        "value": "Hairline dividers between rows and fields (1px solid). Decorative only.\n\n- Discothèque: Lights on `#d6ccba`, Lights off `#3a322b`\n- Devis: Day `#a9b8ae`, Night `#2e4238`\n- Folio: Light `#dde1e6`, Dark `#2c333c`\n- Relais: Day `#c9d1df`, Night `#2a3550`"
       }
     },
     {
       "name": "--rust",
       "description": {
         "kind": "markdown",
-        "value": "Danger and errors: text on paper (5.2:1), deletions in diffs, stamps, links.\n\n- Discothèque: Lights on `#a8401a`, Lights off `#f0a27a`\n- Devis: Day `#a3261b`, Night `#ff9d91`\n- Folio: Light `#b42318`, Dark `#f2877d`\n- Relais: Day `#b42318`, Night `#ff9d91`"
+        "value": "Danger and errors: text on paper, deletions in diffs, stamps. A true red, so an error never reads as the vermilion of an action.\n\n- Discothèque: Lights on `#a3231c`, Lights off `#ff9a85`\n- Devis: Day `#a3261b`, Night `#ff9d91`\n- Folio: Light `#b42318`, Dark `#f2877d`\n- Relais: Day `#b42318`, Night `#ff9d91`"
       }
     },
     {
       "name": "--rust-soft",
       "description": {
         "kind": "markdown",
-        "value": "Background of blocking problems and deleted text.\n\n- Discothèque: Lights on `#fbe6dc`, Lights off `#3b1a0e`\n- Devis: Day `#f8e1dd`, Night `#3b1a16`\n- Folio: Light `#fdecea`, Dark `#3a1714`\n- Relais: Day `#fbe1de`, Night `#3b1a16`"
+        "value": "Background of blocking problems and deleted text.\n\n- Discothèque: Lights on `#f9e2dc`, Lights off `#3a1510`\n- Devis: Day `#f8e1dd`, Night `#3b1a16`\n- Folio: Light `#fdecea`, Dark `#3a1714`\n- Relais: Day `#fbe1de`, Night `#3b1a16`"
       }
     },
     {
       "name": "--selected-soft",
       "description": {
         "kind": "markdown",
-        "value": "A soft selection fill.\n\n- Discothèque: Lights on `var(--mustard-soft)` → `#fff1c7`, Lights off `var(--mustard-soft)` → `#3a2a0c`\n- Devis: Day `var(--mustard-soft)` → `#fff3b8`, Night `var(--mustard-soft)` → `#3a3010`\n- Folio: Light `var(--folio-accent-soft)` → `#e8f0fc`, Dark `var(--folio-accent-soft)` → `#17253b`\n- Relais: Day `var(--teal-soft)` → `#dde6fa`, Night `var(--teal-soft)` → `#14254a`"
+        "value": "A soft selection fill.\n\n- Discothèque: Lights on `var(--mustard-soft)` → `#fbeec9`, Lights off `var(--mustard-soft)` → `#362808`\n- Devis: Day `var(--mustard-soft)` → `#fff3b8`, Night `var(--mustard-soft)` → `#3a3010`\n- Folio: Light `var(--folio-accent-soft)` → `#e8f0fc`, Dark `var(--folio-accent-soft)` → `#17253b`\n- Relais: Day `var(--teal-soft)` → `#dde6fa`, Night `var(--teal-soft)` → `#14254a`"
       }
     },
     {
       "name": "--shadow-dialog",
       "description": {
         "kind": "markdown",
-        "value": "Command palette, popovers, side panels.\n\n- Discothèque: Lights on `8px 8px 0 #3b2416`, Lights off `8px 8px 0 #000000`\n- Devis: Day `0 16px 40px rgba(19,36,29,0.22)`, Night `0 16px 40px rgba(0,0,0,0.6)`\n- Folio: Light `0 16px 40px rgba(16, 24, 40, 0.18), 0 2px 6px rgba(16, 24, 40, 0.08)`, Dark `0 16px 40px rgba(0, 0, 0, 0.65)`\n- Relais: Day `0 16px 40px rgba(20,33,61,0.22)`, Night `0 16px 40px rgba(0,0,0,0.6)`"
+        "value": "Command palette, popovers, side panels.\n\n- Discothèque: Lights on `6px 6px 0 #1f1813`, Lights off `6px 6px 0 #000000`\n- Devis: Day `0 16px 40px rgba(19,36,29,0.22)`, Night `0 16px 40px rgba(0,0,0,0.6)`\n- Folio: Light `0 16px 40px rgba(16, 24, 40, 0.18), 0 2px 6px rgba(16, 24, 40, 0.08)`, Dark `0 16px 40px rgba(0, 0, 0, 0.65)`\n- Relais: Day `0 16px 40px rgba(20,33,61,0.22)`, Night `0 16px 40px rgba(0,0,0,0.6)`"
       }
     },
     {
       "name": "--shadow-drag",
       "description": {
         "kind": "markdown",
-        "value": "Anything being dragged.\n\n- Discothèque: Lights on `10px 14px 0 rgba(59,36,22,0.35)`, Lights off `10px 14px 0 rgba(0,0,0,0.6)`\n- Devis: Day `0 12px 28px rgba(19,36,29,0.25)`, Night `0 12px 28px rgba(0,0,0,0.6)`\n- Folio: Light `0 12px 24px rgba(16, 24, 40, 0.18)`, Dark `0 12px 24px rgba(0, 0, 0, 0.6)`\n- Relais: Day `0 12px 28px rgba(20,33,61,0.25)`, Night `0 12px 28px rgba(0,0,0,0.6)`"
+        "value": "Anything being dragged.\n\n- Discothèque: Lights on `8px 10px 0 rgba(31,24,19,0.28)`, Lights off `8px 10px 0 rgba(0,0,0,0.6)`\n- Devis: Day `0 12px 28px rgba(19,36,29,0.25)`, Night `0 12px 28px rgba(0,0,0,0.6)`\n- Folio: Light `0 12px 24px rgba(16, 24, 40, 0.18)`, Dark `0 12px 24px rgba(0, 0, 0, 0.6)`\n- Relais: Day `0 12px 28px rgba(20,33,61,0.25)`, Night `0 12px 28px rgba(0,0,0,0.6)`"
       }
     },
     {
       "name": "--shadow-highlight",
       "description": {
         "kind": "markdown",
-        "value": "A preview or field that just changed (new structure preview, toast).\n\n- Discothèque: `4px 4px 0 #e1a730`\n- Devis: `0 0 0 3px #ffd23f`\n- Folio: Light `0 0 0 3px #e8f0fc`, Dark `0 0 0 3px #17253b`\n- Relais: Day `0 0 0 3px #1d3a8a`, Night `0 0 0 3px #8fb0ff`"
+        "value": "A preview or field that just changed (new structure preview, toast).\n\n- Discothèque: `3px 3px 0 #ecb02e`\n- Devis: `0 0 0 3px #ffd23f`\n- Folio: Light `0 0 0 3px #e8f0fc`, Dark `0 0 0 3px #17253b`\n- Relais: Day `0 0 0 3px #1d3a8a`, Night `0 0 0 3px #8fb0ff`"
       }
     },
     {
       "name": "--shadow-lift",
       "description": {
         "kind": "markdown",
-        "value": "Hovered cards, selected nav item.\n\n- Discothèque: Lights on `4px 4px 0 #3b2416`, Lights off `4px 4px 0 #000000`\n- Devis: `none`\n- Folio: Light `0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04)`, Dark `0 1px 3px rgba(0, 0, 0, 0.5)`\n- Relais: Day `0 1px 3px rgba(20,33,61,0.10)`, Night `0 1px 3px rgba(0,0,0,0.5)`"
+        "value": "Hovered cards, selected nav item.\n\n- Discothèque: Lights on `3px 3px 0 #1f1813`, Lights off `3px 3px 0 #000000`\n- Devis: `none`\n- Folio: Light `0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04)`, Dark `0 1px 3px rgba(0, 0, 0, 0.5)`\n- Relais: Day `0 1px 3px rgba(20,33,61,0.10)`, Night `0 1px 3px rgba(0,0,0,0.5)`"
       }
     },
     {
       "name": "--shadow-panel-highlight",
       "description": {
         "kind": "markdown",
-        "value": "The shadow of a panel-highlight panel: none in Lights on, where the panel is mustard already; a mustard offset in Lights off, so the soft panel still reads as the one that calls for you.\n\n- Discothèque: Lights on `none`, Lights off `4px 4px 0 #e1a730`\n- Devis: `none`\n- Folio: `none`\n- Relais: `none`"
+        "value": "The shadow of a panel-highlight panel: none in Lights on, where the panel is mustard already; a mustard offset in Lights off, so the soft panel still reads as the one that calls for you.\n\n- Discothèque: Lights on `none`, Lights off `3px 3px 0 #ecb02e`\n- Devis: `none`\n- Folio: `none`\n- Relais: `none`"
       }
     },
     {
       "name": "--shadow-press",
       "description": {
         "kind": "markdown",
-        "value": "Primary buttons at rest; collapses to 0 on press.\n\n- Discothèque: Lights on `3px 3px 0 #3b2416`, Lights off `3px 3px 0 #000000`\n- Devis: `none`\n- Folio: Light `0 1px 2px rgba(16, 24, 40, 0.05)`, Dark `0 1px 2px rgba(0, 0, 0, 0.4)`\n- Relais: `none`"
+        "value": "Primary buttons at rest; collapses to 0 on press.\n\n- Discothèque: Lights on `2px 2px 0 #1f1813`, Lights off `2px 2px 0 #000000`\n- Devis: `none`\n- Folio: Light `0 1px 2px rgba(16, 24, 40, 0.05)`, Dark `0 1px 2px rgba(0, 0, 0, 0.4)`\n- Relais: `none`"
       }
     },
     {
@@ -1398,70 +1503,70 @@
       "name": "--spring-pop",
       "description": {
         "kind": "markdown",
-        "value": "Things you caused appearing: ticks, chips, stamps, the pill after publishing. A visible bounce. A spring as a CSS `linear()` curve; pair it with `--spring-pop-duration`.\n\n- Discothèque: `linear(…) (34 points)`\n- Devis: `linear(…) (26 points)`\n- Folio: `linear(…) (26 points)`\n- Relais: `linear(…) (32 points)`"
+        "value": "Things you caused appearing: ticks, chips, stamps, the pill after publishing. A visible bounce. A spring as a CSS `linear()` curve; pair it with `--spring-pop-duration`.\n\n- Discothèque: `linear(…) (27 points)`\n- Devis: `linear(…) (26 points)`\n- Folio: `linear(…) (26 points)`\n- Relais: `linear(…) (32 points)`"
       }
     },
     {
       "name": "--spring-pop-duration",
       "description": {
         "kind": "markdown",
-        "value": "How long the pop spring takes to settle.\n\n- Discothèque: `550ms`\n- Devis: `417ms`\n- Folio: `417ms`\n- Relais: `517ms`"
+        "value": "How long the pop spring takes to settle.\n\n- Discothèque: `433ms`\n- Devis: `417ms`\n- Folio: `417ms`\n- Relais: `517ms`"
       }
     },
     {
       "name": "--spring-settle",
       "description": {
         "kind": "markdown",
-        "value": "Things landing after a move: lifted rows, the flying title, a dialog. Bounces once. A spring as a CSS `linear()` curve; pair it with `--spring-settle-duration`.\n\n- Discothèque: `linear(…) (40 points)`\n- Devis: `linear(…) (20 points)`\n- Folio: `linear(…) (23 points)`\n- Relais: `linear(…) (32 points)`"
+        "value": "Things landing after a move: lifted rows, the flying title, a dialog. Bounces once. A spring as a CSS `linear()` curve; pair it with `--spring-settle-duration`.\n\n- Discothèque: `linear(…) (26 points)`\n- Devis: `linear(…) (20 points)`\n- Folio: `linear(…) (23 points)`\n- Relais: `linear(…) (32 points)`"
       }
     },
     {
       "name": "--spring-settle-duration",
       "description": {
         "kind": "markdown",
-        "value": "How long the settle spring takes to settle.\n\n- Discothèque: `650ms`\n- Devis: `317ms`\n- Folio: `367ms`\n- Relais: `517ms`"
+        "value": "How long the settle spring takes to settle.\n\n- Discothèque: `417ms`\n- Devis: `317ms`\n- Folio: `367ms`\n- Relais: `517ms`"
       }
     },
     {
       "name": "--stripe-band",
       "description": {
         "kind": "markdown",
-        "value": "Height of each of the four rainbow stripes under the top bar.\n\n- Discothèque: `6px`\n- Devis: `6px`\n- Folio: `0px`\n- Relais: `6px`"
+        "value": "Height of each of the four rainbow stripes under the top bar.\n\n- Discothèque: `3px`\n- Devis: `6px`\n- Folio: `0px`\n- Relais: `6px`"
       }
     },
     {
       "name": "--strong-weight",
       "description": {
         "kind": "markdown",
-        "value": "Weight of bold words in running text: strong and b, and the small headings, terms and table heads in prose.css.\n\n- Discothèque: `700`\n- Devis: `600`\n- Folio: `600`\n- Relais: `600`"
+        "value": "Weight of bold words in running text: strong and b, and the small headings, terms and table heads in prose.css.\n\n- Discothèque: `600`\n- Devis: `600`\n- Folio: `600`\n- Relais: `600`"
       }
     },
     {
       "name": "--success",
       "description": {
         "kind": "markdown",
-        "value": "Live status pill and success buttons. White text on it in light (6.4:1), paper text in dark.\n\n- Discothèque: Lights on `#56651f`, Lights off `#9db050`\n- Devis: Day `#0f5132`, Night `#74d1a0`\n- Folio: Light `#18794e`, Dark `#5cc08f`\n- Relais: Day `#1f6b3e`, Night `#6fd39a`"
+        "value": "Live status pill and success buttons, with on-action text.\n\n- Discothèque: Lights on `#48611d`, Lights off `#a6ba5c`\n- Devis: Day `#0f5132`, Night `#74d1a0`\n- Folio: Light `#18794e`, Dark `#5cc08f`\n- Relais: Day `#1f6b3e`, Night `#6fd39a`"
       }
     },
     {
       "name": "--success-soft",
       "description": {
         "kind": "markdown",
-        "value": "Background of live pills and 'all caught up' notices.\n\n- Discothèque: Lights on `#e7edcf`, Lights off `#232b10`\n- Devis: Day `#d8eedf`, Night `#163024`\n- Folio: Light `#e6f4ec`, Dark `#12301f`\n- Relais: Day `#dcefe3`, Night `#12301f`"
+        "value": "Background of live pills and 'all caught up' notices.\n\n- Discothèque: Lights on `#e4ebcf`, Lights off `#242b12`\n- Devis: Day `#d8eedf`, Night `#163024`\n- Folio: Light `#e6f4ec`, Dark `#12301f`\n- Relais: Day `#dcefe3`, Night `#12301f`"
       }
     },
     {
       "name": "--teal",
       "description": {
         "kind": "markdown",
-        "value": "Scheduled and informational: 'goes out Nov 13', scheduled pills, info notes.\n\n- Discothèque: Lights on `#1f4b5a`, Lights off `#7fb3c4`\n- Devis: Day `#1f4b6e`, Night `#8cc4ff`\n- Folio: Light `#0b6e85`, Dark `#5ec2da`\n- Relais: Day `#1f5f8b`, Night `#8cc8f0`"
+        "value": "Scheduled and informational: 'goes out Nov 13', scheduled pills, info notes.\n\n- Discothèque: Lights on `#1f4b5a`, Lights off `#86bccb`\n- Devis: Day `#1f4b6e`, Night `#8cc4ff`\n- Folio: Light `#0b6e85`, Dark `#5ec2da`\n- Relais: Day `#1f5f8b`, Night `#8cc8f0`"
       }
     },
     {
       "name": "--teal-soft",
       "description": {
         "kind": "markdown",
-        "value": "Background of scheduled pills.\n\n- Discothèque: Lights on `#dcebef`, Lights off `#10262e`\n- Devis: Day `#dce8f3`, Night `#10223a`\n- Folio: Light `#e2f3f7`, Dark `#10292f`\n- Relais: Day `#dde6fa`, Night `#14254a`"
+        "value": "Background of scheduled pills.\n\n- Discothèque: Lights on `#dbe9ec`, Lights off `#12282f`\n- Devis: Day `#dce8f3`, Night `#10223a`\n- Folio: Light `#e2f3f7`, Dark `#10292f`\n- Relais: Day `#dde6fa`, Night `#14254a`"
       }
     },
     {
@@ -1475,14 +1580,14 @@
       "name": "--text-body",
       "description": {
         "kind": "markdown",
-        "value": "Default UI text and inputs. A whole font value: write `font: var(--text-body)`, with `letter-spacing: var(--text-body-tracking)`.\n\n- Discothèque: `400 16px/1.55 var(--font-body)` → `400 16px/1.55 \"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\",…`\n- Devis: `400 15px/1.55 var(--font-body)` → `400 15px/1.55 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe U…`\n- Folio: `400 14px/1.5 var(--font-body)` → `400 14px/1.5 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `400 15px/1.55 var(--font-body)` → `400 15px/1.55 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
+        "value": "Default UI text and inputs. A whole font value: write `font: var(--text-body)`, with `letter-spacing: var(--text-body-tracking)`.\n\n- Discothèque: `400 15px/1.55 var(--font-body)` → `400 15px/1.55 \"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Seg…`\n- Devis: `400 15px/1.55 var(--font-body)` → `400 15px/1.55 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe U…`\n- Folio: `400 14px/1.5 var(--font-body)` → `400 14px/1.5 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `400 15px/1.55 var(--font-body)` → `400 15px/1.55 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
       }
     },
     {
       "name": "--text-body-l",
       "description": {
         "kind": "markdown",
-        "value": "Rich text and previews. A whole font value: write `font: var(--text-body-l)`, with `letter-spacing: var(--text-body-l-tracking)`.\n\n- Discothèque: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 \"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\", …`\n- Devis: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `400 16px/1.65 var(--font-body)` → `400 16px/1.65 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Rich text and previews. A whole font value: write `font: var(--text-body-l)`, with `letter-spacing: var(--text-body-l-tracking)`.\n\n- Discothèque: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 \"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Sego…`\n- Devis: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `400 16px/1.65 var(--font-body)` → `400 16px/1.65 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `400 18px/1.7 var(--font-body)` → `400 18px/1.7 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
@@ -1496,7 +1601,7 @@
       "name": "--text-body-strong",
       "description": {
         "kind": "markdown",
-        "value": "Names and button labels. A whole font value: write `font: var(--text-body-strong)`, with `letter-spacing: var(--text-body-strong-tracking)`.\n\n- Discothèque: `700 16px/1.55 var(--font-body)` → `700 16px/1.55 \"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\",…`\n- Devis: `600 15px/1.55 var(--font-body)` → `600 15px/1.55 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe U…`\n- Folio: `500 14px/1.5 var(--font-body)` → `500 14px/1.5 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 15px/1.55 var(--font-body)` → `600 15px/1.55 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
+        "value": "Names and button labels. A whole font value: write `font: var(--text-body-strong)`, with `letter-spacing: var(--text-body-strong-tracking)`.\n\n- Discothèque: `600 15px/1.55 var(--font-body)` → `600 15px/1.55 \"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Seg…`\n- Devis: `600 15px/1.55 var(--font-body)` → `600 15px/1.55 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe U…`\n- Folio: `500 14px/1.5 var(--font-body)` → `500 14px/1.5 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 15px/1.55 var(--font-body)` → `600 15px/1.55 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
       }
     },
     {
@@ -1545,21 +1650,21 @@
       "name": "--text-display",
       "description": {
         "kind": "markdown",
-        "value": "The one big line on a screen: a greeting, a poster number. A whole font value: write `font: var(--text-display)`, with `letter-spacing: var(--text-display-tracking)`.\n\n- Discothèque: `900 96px/0.9 var(--font-display)` → `900 96px/0.9 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Ge…`\n- Devis: `700 88px/0.9 var(--font-display)` → `700 88px/0.9 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 28px/1.2 var(--font-body)` → `600 28px/1.2 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `700 56px/1 var(--font-display)` → `700 56px/1 'Instrument Sans Variable', 'Instrument Sans', 'Segoe UI…`"
+        "value": "The one big line on a screen: a greeting, a poster number. A whole font value: write `font: var(--text-display)`, with `letter-spacing: var(--text-display-tracking)`.\n\n- Discothèque: `700 56px/1 var(--font-display)` → `700 56px/1 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Geor…`\n- Devis: `700 88px/0.9 var(--font-display)` → `700 88px/0.9 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 28px/1.2 var(--font-body)` → `600 28px/1.2 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `700 56px/1 var(--font-display)` → `700 56px/1 'Instrument Sans Variable', 'Instrument Sans', 'Segoe UI…`"
       }
     },
     {
       "name": "--text-display-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing for --text-display.\n\n- Discothèque: `-0.03em`\n- Devis: `-0.01em`\n- Folio: `-0.01em`\n- Relais: `-0.02em`"
+        "value": "Letter spacing for --text-display.\n\n- Discothèque: `-0.02em`\n- Devis: `-0.01em`\n- Folio: `-0.01em`\n- Relais: `-0.02em`"
       }
     },
     {
       "name": "--text-empty",
       "description": {
         "kind": "markdown",
-        "value": "Empty states: one line. A whole font value: write `font: var(--text-empty)`, with `letter-spacing: var(--text-empty-tracking)`.\n\n- Discothèque: `400 38px/1 var(--font-empty)` → `400 38px/1 \"Bagel Fat One\", \"Karla\", system-ui, sans-serif`\n- Devis: `400 38px/1 var(--font-empty)` → `400 38px/1 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 30px/1.1 var(--font-empty)` → `600 30px/1.1 'Instrument Sans Variable', 'Instrument Sans', system-…`"
+        "value": "Empty states: one line. A whole font value: write `font: var(--text-empty)`, with `letter-spacing: var(--text-empty-tracking)`.\n\n- Discothèque: `700 28px/1.15 var(--font-empty)` → `700 28px/1.15 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `400 38px/1 var(--font-empty)` → `400 38px/1 'Barlow Condensed', 'Arial Narrow', system-ui, sans-serif`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 30px/1.1 var(--font-empty)` → `600 30px/1.1 'Instrument Sans Variable', 'Instrument Sans', system-…`"
       }
     },
     {
@@ -1573,7 +1678,7 @@
       "name": "--text-item",
       "description": {
         "kind": "markdown",
-        "value": "Names in rows and on cards. A whole font value: write `font: var(--text-item)`, with `letter-spacing: var(--text-item-tracking)`.\n\n- Discothèque: `700 20px/1.2 var(--font-display)` → `700 20px/1.2 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Ge…`\n- Devis: `700 20px/1.2 var(--font-display)` → `700 20px/1.2 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 14px/1.4 var(--font-body)` → `600 14px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 21px/1.3 var(--font-display)` → `600 21px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Names in rows and on cards. A whole font value: write `font: var(--text-item)`, with `letter-spacing: var(--text-item-tracking)`.\n\n- Discothèque: `600 17px/1.3 var(--font-display)` → `600 17px/1.3 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", Ge…`\n- Devis: `700 20px/1.2 var(--font-display)` → `700 20px/1.2 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system…`\n- Folio: `600 14px/1.4 var(--font-body)` → `600 14px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 21px/1.3 var(--font-display)` → `600 21px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
@@ -1601,35 +1706,35 @@
       "name": "--text-label",
       "description": {
         "kind": "markdown",
-        "value": "Eyebrows and section labels (with --label-case). A whole font value: write `font: var(--text-label)`, with `letter-spacing: var(--text-label-tracking)`.\n\n- Discothèque: `700 12px/1.3 var(--font-body)` → `700 12px/1.3 \"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\", …`\n- Devis: `600 13px/1.3 var(--font-body)` → `600 13px/1.3 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `500 13px/1.4 var(--font-body)` → `500 13px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `500 11px/1.3 var(--font-body)` → `500 11px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Eyebrows and section labels (with --label-case). A whole font value: write `font: var(--text-label)`, with `letter-spacing: var(--text-label-tracking)`.\n\n- Discothèque: `600 12px/1.3 var(--font-body)` → `600 12px/1.3 \"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Sego…`\n- Devis: `600 13px/1.3 var(--font-body)` → `600 13px/1.3 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `500 13px/1.4 var(--font-body)` → `500 13px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `500 11px/1.3 var(--font-body)` → `500 11px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
       "name": "--text-label-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing for --text-label.\n\n- Discothèque: `0.12em`\n- Devis: `0.08em`\n- Folio: `0`\n- Relais: `0.08em`"
+        "value": "Letter spacing for --text-label.\n\n- Discothèque: `0.05em`\n- Devis: `0.08em`\n- Folio: `0`\n- Relais: `0.08em`"
       }
     },
     {
       "name": "--text-page-title",
       "description": {
         "kind": "markdown",
-        "value": "Page and entry titles. A whole font value: write `font: var(--text-page-title)`, with `letter-spacing: var(--text-page-title-tracking)`.\n\n- Discothèque: `800 56px/0.95 var(--font-display)` → `800 56px/0.95 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 44px/1 var(--font-display)` → `700 44px/1 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system-u…`\n- Folio: `600 22px/1.3 var(--font-body)` → `600 22px/1.3 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 25px/1.2 var(--font-display)` → `600 25px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Page and entry titles. A whole font value: write `font: var(--text-page-title)`, with `letter-spacing: var(--text-page-title-tracking)`.\n\n- Discothèque: `700 38px/1.05 var(--font-display)` → `700 38px/1.05 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 44px/1 var(--font-display)` → `700 44px/1 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', system-u…`\n- Folio: `600 22px/1.3 var(--font-body)` → `600 22px/1.3 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 25px/1.2 var(--font-display)` → `600 25px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
       "name": "--text-page-title-tracking",
       "description": {
         "kind": "markdown",
-        "value": "Letter spacing for --text-page-title.\n\n- Discothèque: `-0.02em`\n- Devis: `-0.01em`\n- Folio: `0`\n- Relais: `-0.01em`"
+        "value": "Letter spacing for --text-page-title.\n\n- Discothèque: `-0.015em`\n- Devis: `-0.01em`\n- Folio: `0`\n- Relais: `-0.01em`"
       }
     },
     {
       "name": "--text-section",
       "description": {
         "kind": "markdown",
-        "value": "Card, tile and form-section headings. A whole font value: write `font: var(--text-section)`, with `letter-spacing: var(--text-section-tracking)`.\n\n- Discothèque: `700 24px/1.15 var(--font-display)` → `700 24px/1.15 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 24px/1.15 var(--font-display)` → `700 24px/1.15 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 18px/1.3 var(--font-display)` → `600 18px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Card, tile and form-section headings. A whole font value: write `font: var(--text-section)`, with `letter-spacing: var(--text-section-tracking)`.\n\n- Discothèque: `600 20px/1.25 var(--font-display)` → `600 20px/1.25 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 24px/1.15 var(--font-display)` → `700 24px/1.15 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 18px/1.3 var(--font-display)` → `600 18px/1.3 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
@@ -1643,7 +1748,7 @@
       "name": "--text-small",
       "description": {
         "kind": "markdown",
-        "value": "Metadata, help text, table cells. A whole font value: write `font: var(--text-small)`, with `letter-spacing: var(--text-small-tracking)`.\n\n- Discothèque: `400 14px/1.5 var(--font-body)` → `400 14px/1.5 \"Karla Variable\", \"Karla\", \"Avenir Next\", \"Segoe UI\", …`\n- Devis: `400 14px/1.5 var(--font-body)` → `400 14px/1.5 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `400 13px/1.45 var(--font-body)` → `400 13px/1.45 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `400 13px/1.45 var(--font-body)` → `400 13px/1.45 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
+        "value": "Metadata, help text, table cells. A whole font value: write `font: var(--text-small)`, with `letter-spacing: var(--text-small-tracking)`.\n\n- Discothèque: `400 13.5px/1.5 var(--font-body)` → `400 13.5px/1.5 \"Archivo Variable\", \"Archivo\", \"Helvetica Neue\", \"Se…`\n- Devis: `400 14px/1.5 var(--font-body)` → `400 14px/1.5 'Hanken Grotesk Variable', 'Hanken Grotesk', 'Segoe UI…`\n- Folio: `400 13px/1.45 var(--font-body)` → `400 13px/1.45 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\"…`\n- Relais: `400 13px/1.45 var(--font-body)` → `400 13px/1.45 'Instrument Sans Variable', 'Instrument Sans', 'Segoe…`"
       }
     },
     {
@@ -1657,7 +1762,7 @@
       "name": "--text-title",
       "description": {
         "kind": "markdown",
-        "value": "Panel and dialog titles. A whole font value: write `font: var(--text-title)`, with `letter-spacing: var(--text-title-tracking)`.\n\n- Discothèque: `800 34px/1.05 var(--font-display)` → `800 34px/1.05 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 32px/1.05 var(--font-display)` → `700 32px/1.05 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 28px/1.2 var(--font-display)` → `600 28px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
+        "value": "Panel and dialog titles. A whole font value: write `font: var(--text-title)`, with `letter-spacing: var(--text-title-tracking)`.\n\n- Discothèque: `700 26px/1.15 var(--font-display)` → `700 26px/1.15 \"Fraunces Variable\", \"Fraunces\", \"Iowan Old Style\", G…`\n- Devis: `700 32px/1.05 var(--font-display)` → `700 32px/1.05 'Barlow Condensed', 'Arial Narrow', 'Segoe UI', syste…`\n- Folio: `600 16px/1.4 var(--font-body)` → `600 16px/1.4 'IBM Plex Sans Variable', \"IBM Plex Sans\", \"Segoe UI\",…`\n- Relais: `600 28px/1.2 var(--font-display)` → `600 28px/1.2 'Instrument Sans Variable', 'Instrument Sans', 'Segoe …`"
       }
     },
     {
@@ -1685,14 +1790,14 @@
       "name": "--ui-size",
       "description": {
         "kind": "markdown",
-        "value": "Default size of UI text.\n\n- Discothèque: `16px`\n- Devis: `15px`\n- Folio: `14px`\n- Relais: `15px`"
+        "value": "Default size of UI text.\n\n- Discothèque: `15px`\n- Devis: `15px`\n- Folio: `14px`\n- Relais: `15px`"
       }
     },
     {
       "name": "--warning-ink",
       "description": {
         "kind": "markdown",
-        "value": "Warning text on paper (5.2:1): suggestions, counters near their limit.\n\n- Discothèque: Lights on `#875700`, Lights off `#e1a730`\n- Devis: Day `#7a5a00`, Night `#ffd23f`\n- Folio: Light `#8a5a00`, Dark `#e5b454`\n- Relais: Day `#6b5200`, Night `#f2c94c`"
+        "value": "Warning text on paper: suggestions, counters near their limit.\n\n- Discothèque: Lights on `#7c5000`, Lights off `#ecb02e`\n- Devis: Day `#7a5a00`, Night `#ffd23f`\n- Folio: Light `#8a5a00`, Dark `#e5b454`\n- Relais: Day `#6b5200`, Night `#f2c94c`"
       }
     },
     {
